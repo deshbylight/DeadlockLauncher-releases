@@ -1,11 +1,11 @@
 {
-  "version": "0.6.5",
-  "notes": "Closed mod modes are shown grey with a lock for accounts without mod access; search, groups and own servers no longer start them. Offline own-server start removed while access goes by codes. Sign-out link on the access code screen. Hub file downloads recover from read errors.",
-  "pub_date": "2026-11-28T17:46:15.854Z",
+  "version": "0.6.6",
+  "notes": "Faster guest connection (Steam tunnel warms up during join); in-game 3D preview of imported skin cards; Graphics lab cvar names readable; HUD mod reload probe (CLI dl76)",
+  "pub_date": "2026-11-28T18:47:32.532Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3lRdUpyTzcwTzBKQzJLbnhqQ0J4eER2d2NURSt6TWwrSkduTGtTVlJSZllFeVVJVy9tSnNScjlrQXhxSGJqNndVQnpoMUhPblpqbVE2eUVENEtjK3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODg3OTc1CWZpbGU6TG9ja1N0ZXBfMC42LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi41Ck5WcklCS0hCY3Vtc21ncmRwbGt5c0FMQzBaWURjMjhRUVJobFhaYXgvTE9zWFkrTjBxdENzRGlPeS96UGF3em5ZNm5YYlloQTdndlRjQzdHUWY0a0R3PT0K",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9UcE12N3MzQ09BOU1HeUVjM1J4SGl3SzNlb2JOQkNpYlRkbnBiakhZZUFBUEhBMC9RUzhEemJSR2dBVytFcmtPeVBYZ0pjT1ZTbnByTWJNN3VZeEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkxNjUyCWZpbGU6TG9ja1N0ZXBfMC42LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42Cndia3FOOVBqUVpIZFV0VUxBV3ZkVUozOHBEQ1VTVWFheGN2QU90ZUVUYk8vVTRuMlpZU1VVaExtakFYdU9MbDZPSnhBcVlUajJCQmtJam1BM1hhYUR3PT0K",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.6_x64-setup.exe"
     }
   }
 }

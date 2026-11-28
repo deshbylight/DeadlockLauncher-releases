@@ -640,7 +640,9 @@ async function check() {
       else post({ kind: 'ready', text: L.window })
     }
     if (now !== have) {
-      post(now ? { kind: 'apply', addon: now } : { kind: 'reset' })
+      // The map the game shows (launcher /current, game_map.rs): a sandbox reloads on it, never on a guessed one.
+      const map = cur.map || ''
+      post(now ? { kind: 'apply', addon: now, map } : { kind: 'reset', map })
       have = now
     }
   } catch (e) {

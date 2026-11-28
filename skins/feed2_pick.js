@@ -1,6 +1,6 @@
 'use strict'
 // Fork dl59 installed tab of the in-game picker page (feed2.html; skins_pick.ts, skins_library_side.ts): the same picks
-// and groups as the launcher's library. Cards are picked by GameBanana mod; the page maps each to store ids:
+// and groups as the launcher's library. Cards are picked by card id (pickCardOf); the page maps each to store ids:
 //   wear / group: one skin per hero of the mod (the worn one, else the first) and every mod row of it;
 //   delete: every installed skin and mod row of it.
 // Commands: pickwear~<mods>, picktakeoff~<mods>, pickremove~<mods>, groupsave~<name>~<mods> (empty = what is worn now), groupdel~<i>.
@@ -32,28 +32,39 @@ const PICK_TEXT = {
 }
 const PK = () => (L === T.en ? PICK_TEXT.en : PICK_TEXT.ru)
 
-/** pickMods reads "101,102" into GameBanana mod numbers. */
+/** pickMods reads "101,102" into card ids (pickCardOf). */
 const pickMods = (arg) => (arg || '').split(',').map(Number).filter((m) => m > 0)
+
+/** pickCardOf is the window's card id of a store row (launcher ingame_skins_page.ts cardMod): its GameBanana mod,
+ *  else one id per imported file (gbMod 0), FNV-1a of its `local<hex>` prefix above 2e9. */
+function pickCardOf(row) {
+  if (row.gbMod) return row.gbMod
+  let h = 0x811c9dc5
+  for (const c of row.id.replace(/_\d+$/, '')) h = Math.imul(h ^ c.charCodeAt(0), 0x01000193) >>> 0
+  return 2000000000 + (h % 100000000)
+}
+/** pickRows are the mod rows of a card. */
+const pickRows = (mod) => ((state && state.mods) || []).filter((m) => pickCardOf(m) === mod)
 
 /** wearIds are the store ids that put mods on: one skin per hero (worn first) and every mod row. */
 function wearIds(mods) {
   const ids = []
   for (const mod of mods) {
-    const skins = state.installed.filter((s) => s.gbMod === mod)
+    const skins = state.installed.filter((s) => pickCardOf(s) === mod)
     const heroes = new Set()
     for (const s of [...skins.filter((x) => state.selected[x.hero] === x.id), ...skins]) {
       if (heroes.has(s.hero)) continue
       heroes.add(s.hero)
       ids.push(s.id)
     }
-    if (HAS_MORE) for (const m of modRows(mod)) ids.push(m.id)
+    if (HAS_MORE) for (const m of pickRows(mod)) ids.push(m.id)
   }
   return ids
 }
 
 /** allIds are every installed row of the mods (deletion). */
 const allIds = (mods) => mods.flatMap((mod) =>
-  state.installed.filter((s) => s.gbMod === mod).map((s) => s.id).concat(HAS_MORE ? modRows(mod).map((m) => m.id) : []))
+  state.installed.filter((s) => pickCardOf(s) === mod).map((s) => s.id).concat(HAS_MORE ? pickRows(mod).map((m) => m.id) : []))
 
 const idArg = (list) => encodeURIComponent(list.join(','))
 

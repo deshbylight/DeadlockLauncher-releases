@@ -1,11 +1,11 @@
 {
-  "version": "0.6.9",
-  "notes": "HUD mod test (CLI dl78): after loading skins in the hideout, the health bar is moved for one second to test live HUD mod styles",
-  "pub_date": "2026-11-28T19:24:02.592Z",
+  "version": "0.6.10",
+  "notes": "Removes the HUD mod test from 0.6.9 (CLI dl79): the health bar no longer moves after loading skins in the hideout",
+  "pub_date": "2026-11-28T19:39:56.930Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzV0ek9VNlJvU0FURVBqTGY1dkdNVWY1bVg0RG9PT0ZYWUFLTEJjM2RPR1o1cjVKd2lLYjhkNHVRYWo2cGsrNG1OVzZwaklkOWk2T3FjaFpNTGVHMmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzODQyCWZpbGU6TG9ja1N0ZXBfMC42LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45CjU3S09VaFlPUW1Xd1lDYTRtWjRYb3owaTJ5Z1dwK1hBaUtSSkEyTEt3cFVjWjY1dnZ0NDdqVFFKaCtpU2k1aHJLbVFvTXUzaEJTY0h3Umk2TnBxZ0NRPT0K",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3lzRHdzbXpOdDRSMG9MK1pvRVEvbFNqTmxxcThmcDFPOGZJOE9PZVd5YUtZQzFjbEZuRVh3L1I0TUp3ZS9JdWxJc0gzU2JGNnZvQXd2UkVKc09ESVFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk0Nzk2CWZpbGU6TG9ja1N0ZXBfMC42LjEwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTAKR1BHaHB5MWpnRjN2NGhnVVVESUdVVC9HYjBORzZ2NDdDek9sNXRFajNBN0xTVmZ5Tm9QVkNMUzhpN3BsNGo1eUxxb0YvNkhYS1RWR2dTTzIvQnRHQ3c9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.10_x64-setup.exe"
     }
   }
 }

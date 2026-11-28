@@ -1,11 +1,11 @@
 {
-  "version": "0.6.6",
-  "notes": "Faster guest connection (Steam tunnel warms up during join); in-game 3D preview of imported skin cards; Graphics lab cvar names readable; HUD mod reload probe (CLI dl76)",
-  "pub_date": "2026-11-28T18:47:32.532Z",
+  "version": "0.6.7",
+  "notes": "Fix: game crash in the hideout a few seconds after loading skins (CLI dl77 removes the HUD mod probe)",
+  "pub_date": "2026-11-28T19:02:10.371Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9UcE12N3MzQ09BOU1HeUVjM1J4SGl3SzNlb2JOQkNpYlRkbnBiakhZZUFBUEhBMC9RUzhEemJSR2dBVytFcmtPeVBYZ0pjT1ZTbnByTWJNN3VZeEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkxNjUyCWZpbGU6TG9ja1N0ZXBfMC42LjZfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi42Cndia3FOOVBqUVpIZFV0VUxBV3ZkVUozOHBEQ1VTVWFheGN2QU90ZUVUYk8vVTRuMlpZU1VVaExtakFYdU9MbDZPSnhBcVlUajJCQmtJam1BM1hhYUR3PT0K",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.6_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3l5SjhreTQxWThXQmdsbjZZZXd6S29DLzBpSXZRTC9uZ0hBZktrbVhpUGpjMk9GTFpOMENIUnV4NjBjNkJUamNuMDRhUktwb2xHR2dpaWNNVm1CQVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkyNTI5CWZpbGU6TG9ja1N0ZXBfMC42LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43CnBCLzhIdUQrVnVwaDFaVnlFVytobDJINmNWai8xYmJQUXp3Z3VTbFZ5OUc2K0ovTEJrTkpwcUhVN3NCc0dreVlQbll1cUM0V2ZSSlkxZ3hnMnBqdkRRPT0K",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.7_x64-setup.exe"
     }
   }
 }

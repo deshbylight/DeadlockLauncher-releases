@@ -1,11 +1,11 @@
 {
-  "version": "0.6.11",
-  "notes": "In-game graphics presets: a preset now applies fully (settings skipped while their panel was loading are applied by the next update); the chosen preset is no longer reset after an unrelated game crash (CLI dl80)",
-  "pub_date": "2026-11-28T19:42:44.094Z",
+  "version": "0.6.12",
+  "notes": "HUD mod test 6 (CLI dl81): after loading skins in the hideout, the health bar is shortened for 3 seconds to test live HUD mod styles",
+  "pub_date": "2026-11-28T19:50:25.549Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzUvOWNjaDUxQTdRdjlUdlBkNzNvOGlkUWZ2b3pETmt3N3hTeXh4M3R5d2J6dDFya3hralFDTlU3SUtGZDQyZjBSS3JjOEd4ckZDRTZoelI4YXlGWHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk0OTYzCWZpbGU6TG9ja1N0ZXBfMC42LjExX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTEKYWVOOVVrV0JnWmg4ME5RUnROd1B4aWJ3RFVRb2ZXeXprM2wwSUF0RUFxU2JMZVBPc3ZPNzIvcFg4RkwvaXdnN2xuaWFiVzFFY3dXa3FnQVZKWjZTQ1E9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.11_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzVDQ2g5MU8wVUdSTnR1SmFxcldlcWM0UzBmNFU0QmNyY1ljaTNCV1NjZG42RFRIdkM5aGd6L2FLNk5HQVNRMlNOQmgwTFVJNWVpczN2SHptcHlpamdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk1NDI1CWZpbGU6TG9ja1N0ZXBfMC42LjEyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTIKZHNWS204bXdHYVNTK01MSnUvdEtaQmkrdHVHc0xhM09kcCt5NVFPclZNRXhTZnZYYWNQRnM0SUVtMlBRaUxZN2QzY05jSSs5V2R2ZTlTZ0tRYVlFQWc9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.12_x64-setup.exe"
     }
   }
 }

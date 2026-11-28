@@ -1,11 +1,11 @@
 {
-  "version": "0.6.8",
-  "notes": "Benchmark (Settings → Performance) now opens for every access code, including search-only codes",
-  "pub_date": "2026-11-28T19:04:06.645Z",
+  "version": "0.6.9",
+  "notes": "HUD mod test (CLI dl78): after loading skins in the hideout, the health bar is moved for one second to test live HUD mod styles",
+  "pub_date": "2026-11-28T19:24:02.592Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bytwbWdVNUl6KytDNmdUU2h3YllNU09nYXpzalR1TUlMQStyUG5IZVpzaG9YS2wzYS9kZFlPc1dFdW5VS2M4Z05YSnNGZlIvc2pzeERGdlNtaVpsNFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkyNjQ2CWZpbGU6TG9ja1N0ZXBfMC42LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44CnArdURWUlM5Z0RoVkRNMDVPUWxkQ1c5cFlEYUMxUHg0UVBEU3oydURNaWVrSGhRWHBEV3EwSzhtM3FPbFJnYVFSMk11WmpGT3BqQTRFZTcrQzgxZEJnPT0K",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzV0ek9VNlJvU0FURVBqTGY1dkdNVWY1bVg0RG9PT0ZYWUFLTEJjM2RPR1o1cjVKd2lLYjhkNHVRYWo2cGsrNG1OVzZwaklkOWk2T3FjaFpNTGVHMmcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzODQyCWZpbGU6TG9ja1N0ZXBfMC42LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi45CjU3S09VaFlPUW1Xd1lDYTRtWjRYb3owaTJ5Z1dwK1hBaUtSSkEyTEt3cFVjWjY1dnZ0NDdqVFFKaCtpU2k1aHJLbVFvTXUzaEJTY0h3Umk2TnBxZ0NRPT0K",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.9_x64-setup.exe"
     }
   }
 }

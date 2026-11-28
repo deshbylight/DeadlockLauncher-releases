@@ -1,11 +1,11 @@
 {
-  "version": "0.6.7",
-  "notes": "Fix: game crash in the hideout a few seconds after loading skins (CLI dl77 removes the HUD mod probe)",
-  "pub_date": "2026-11-28T19:02:10.371Z",
+  "version": "0.6.8",
+  "notes": "Benchmark (Settings → Performance) now opens for every access code, including search-only codes",
+  "pub_date": "2026-11-28T19:04:06.645Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3l5SjhreTQxWThXQmdsbjZZZXd6S29DLzBpSXZRTC9uZ0hBZktrbVhpUGpjMk9GTFpOMENIUnV4NjBjNkJUamNuMDRhUktwb2xHR2dpaWNNVm1CQVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkyNTI5CWZpbGU6TG9ja1N0ZXBfMC42LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi43CnBCLzhIdUQrVnVwaDFaVnlFVytobDJINmNWai8xYmJQUXp3Z3VTbFZ5OUc2K0ovTEJrTkpwcUhVN3NCc0dreVlQbll1cUM0V2ZSSlkxZ3hnMnBqdkRRPT0K",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bytwbWdVNUl6KytDNmdUU2h3YllNU09nYXpzalR1TUlMQStyUG5IZVpzaG9YS2wzYS9kZFlPc1dFdW5VS2M4Z05YSnNGZlIvc2pzeERGdlNtaVpsNFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkyNjQ2CWZpbGU6TG9ja1N0ZXBfMC42LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi44CnArdURWUlM5Z0RoVkRNMDVPUWxkQ1c5cFlEYUMxUHg0UVBEU3oydURNaWVrSGhRWHBEV3EwSzhtM3FPbFJnYVFSMk11WmpGT3BqQTRFZTcrQzgxZEJnPT0K",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.8_x64-setup.exe"
     }
   }
 }

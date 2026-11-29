@@ -1,11 +1,11 @@
 {
-  "version": "0.6.21",
-  "notes": "In-game skins: test build for hero portrait refresh (portraits briefly show a marker icon after a skin change)",
-  "pub_date": "2026-11-29T12:37:37.022Z",
+  "version": "0.6.22",
+  "notes": "New Mods -> LockStep section: mods uploaded by authors to our hub, reviewed by an admin, installed in one click",
+  "pub_date": "2026-11-29T12:52:38.358Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJkUUZDRzlZV2RUbWI1YTk2anQ0NlI2QlppQzRYeHl4dEh2U242S0pNVjZTZXA1WmR0R2ZSK09vcXBmNHVCQTF1WVp1VEt2Q2xUUUErOGw0QTd1VGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU1ODU2CWZpbGU6TG9ja1N0ZXBfMC42LjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjEKWGp6Tm53OUNQSEJQRGxhN0hBSHFDc3JqS2VTQ1M1RGRzdkFubnZ3M1A3U0pnOFd4dmMrRkFqZTZnb0c2ZG0vQ0xRRU00dmZPN3dBK1lpUXcrV2RCQnc9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3pQWkMxRzlRR1Q3cmVVYkpyOW5NVDJTRTZ5MnFVbklENDJSL1h1d1ZRTVNjSGpNYWhvd0ZGWExoL0FqZmI5UHI2bWhMZmhVSTVCSUQwMlNRWlR3T0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU2NzU3CWZpbGU6TG9ja1N0ZXBfMC42LjIyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjIKZmNkdy94VmcwNHZNcWs5ZmtzNnV6NnhFeDB5YUZqRVc5eTdPYXdRcWtjUWRTOHl2amtPNzN5RTh3OFJjcWdDdmJSNFo5Rm8zTkpWL2ZkTVFQcnNhRHc9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.22_x64-setup.exe"
     }
   }
 }

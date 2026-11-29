@@ -638,7 +638,8 @@ async function sendHud(addon) {
 }
 async function check() {
   try {
-    const cur = await local('/current')
+    // have: a HUD-only change keeps the mounted addon, no map reload (launcher skins_base.rs, D-436).
+    const cur = await local('/current?have=' + encodeURIComponent(have))
     const now = cur.addon || ''
     offline = false
     // The launcher's language (launcher 0.5.25+): a page started before the launcher sent Russian, and the player

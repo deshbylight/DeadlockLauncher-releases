@@ -1,11 +1,11 @@
 {
-  "version": "0.6.28",
-  "notes": "Skins: a skin's hero card now shows live on your own top bar portrait",
-  "pub_date": "2026-11-29T14:04:36.521Z",
+  "version": "0.6.29",
+  "notes": "In-game skins window shows card pictures of imported mods (fork dl95); a mod installed from LockStep keeps its preview as the card picture",
+  "pub_date": "2026-11-29T16:06:20.475Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzF4Uk5tc2JrV3FkdEcxNHg1WHdTVnJPSTBXWE5GaE1nNWJZN2p0UDFpaVpxNlZoK0xBcTVOY1lmamhWRFVPWmN0RGtibnV3WWJ4VjJ0WStpVGpsTVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYxMDc2CWZpbGU6TG9ja1N0ZXBfMC42LjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjgKaFIxTVczQmQvWXZZOVNwUlBnR014blkrUGNXQXJab2lRYi9JbEVUZUY0dGdEREtlVXJqanJHVWJ3U2RySlFrSWoraU9VK3RRZ1ZZWHJBWTgweTFoQ2c9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzhCRW95M2JDN2xhdWMybjNBTnlNQXRVMjhFMS9ZcFk4bjU4Yk04dTlxTm1FOHdMQ3VBYnM0ak1iMDV4eTZ0dDloSlZmMWE2aHJCaUlTS1lxVEhUY3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MzgwCWZpbGU6TG9ja1N0ZXBfMC42LjI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjkKTlQwUWo0NDFDZnl3Z2NFWE02NldOYUg0RGhUUS9QbEtha28xY2VlWkdzSHpjeWNPNjVpdFNNQWs1TFQxZEtYOThNRng4SXQzRkQ4bG5UTUI4bjNTQ2c9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.29_x64-setup.exe"
     }
   }
 }

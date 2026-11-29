@@ -1,11 +1,11 @@
 {
-  "version": "0.6.29",
-  "notes": "In-game skins window shows card pictures of imported mods (fork dl95); a mod installed from LockStep keeps its preview as the card picture",
-  "pub_date": "2026-11-29T16:06:20.475Z",
+  "version": "0.6.30",
+  "notes": "LockStep hub mods open the same card and page as GameBanana mods: 3D preview, Download / Wear / Delete; author and admin controls in their own labelled blocks; likes and views",
+  "pub_date": "2026-11-29T16:27:11.593Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzhCRW95M2JDN2xhdWMybjNBTnlNQXRVMjhFMS9ZcFk4bjU4Yk04dTlxTm1FOHdMQ3VBYnM0ak1iMDV4eTZ0dDloSlZmMWE2aHJCaUlTS1lxVEhUY3dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY4MzgwCWZpbGU6TG9ja1N0ZXBfMC42LjI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjkKTlQwUWo0NDFDZnl3Z2NFWE02NldOYUg0RGhUUS9QbEtha28xY2VlWkdzSHpjeWNPNjVpdFNNQWs1TFQxZEtYOThNRng4SXQzRkQ4bG5UTUI4bjNTQ2c9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.29_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9aSGZoNU0rc0pyNS9JSnJSM2RBaUNkakJPWUNOT0ZGdlIxZnVnbi9idXNodVY4ZUhWaXRkb3NFa0RSdUVYQzBhR0VWR3VmRTgyem1UMHZOMEViZlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5NjMxCWZpbGU6TG9ja1N0ZXBfMC42LjMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzAKRFpBV2swbXhiUjhEWE1ESVFlQi8xSGhFVmVnUjNWcGlsb0xDRTZTelVWZFpuZEJHbkNkVTFHUGt6aGpqTzFKU1NoTXdpUkhScE1jN3owUXFEZEtPREE9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.30_x64-setup.exe"
     }
   }
 }

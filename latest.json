@@ -1,11 +1,11 @@
 {
-  "version": "0.6.16",
-  "notes": "Maps: a map now loads once. Map mods no longer load a second time, and entering Hero Testing or another practice map no longer reloads it for skins (that reload skipped hero select). Skins picked in the in-game window on a practice map still reload it.",
-  "pub_date": "2026-11-29T09:52:33.946Z",
+  "version": "0.6.17",
+  "notes": "Skins library: imported skins without a GameBanana page show their own card picture (thumb.png)",
+  "pub_date": "2026-11-29T10:12:28.651Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzhYSjNYalhrUVZZcVBKMzVGTE9BUFdKN3BwbUdLam5CSU1kV2ZhdlgveXZBUFRlVnp3bEwxK1hVTHRWSXNIZ1VCYWx6U0hVbVU0NXdySmpnZnBaOVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ1OTUzCWZpbGU6TG9ja1N0ZXBfMC42LjE2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTYKMEMrKzZQNEtFVGNaMWE5LzAyWGZSTXFPdUo2cXBCcVYrZXFTVy9VQSt3TkkyUVYvaUszcldGNW11TmhyMkF1bENNUUt4YVRsc3VYcWdERU4vd0ZERHc9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.16_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3c4Y2JMd2d5UHZPZUl5YXNlTjRiQzBoYW10Q1ptU0F0QTBjYWp4d2R0YWRZeC9nOUN4QjFpcmc5aHIyNmpJVWNoMVN5bXp2cHBodStkL05zek9ITGdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ3MTQ4CWZpbGU6TG9ja1N0ZXBfMC42LjE3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTcKcnFYc1FCU3VRNDBRQXNZQjZ6M0ZSWFMvOTQvWU12djIzZTNRTWNLYzByTE1HelJkYk4rUHJ4SWF0V2N0L2drbUtTb04ra2lhT3pBRWZkUk1pbVNCQXc9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.17_x64-setup.exe"
     }
   }
 }

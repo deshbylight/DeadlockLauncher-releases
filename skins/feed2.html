@@ -625,6 +625,17 @@ async function relayLoop() {
 // ---- the choice the launcher holds versus the mounted addon ----
 let have = q.get('have') || ''
 let offline = false
+// Live HUD mod rules of the addon (launcher /hud, skins_hud_live.rs): the fork writes them as inline styles on the
+// live HUD after the hideout load (RB/Launcher/SkinsNoReload.md). Sent once per addon, after its apply.
+let hudSent = ''
+async function sendHud(addon) {
+  try {
+    const h = await local('/hud?addon=' + encodeURIComponent(addon))
+    post({ kind: 'hud', addon, rules: Array.isArray(h.rules) ? h.rules : [], error: h.error || '' })
+  } catch (e) {
+    // A launcher without /hud (before live HUD mods): the HUD mod applies on the next game start, as before.
+  }
+}
 async function check() {
   try {
     const cur = await local('/current')
@@ -644,6 +655,10 @@ async function check() {
       const map = cur.map || ''
       post(now ? { kind: 'apply', addon: now, map } : { kind: 'reset', map })
       have = now
+    }
+    if (now && now !== hudSent) {
+      hudSent = now
+      await sendHud(now)
     }
   } catch (e) {
     if (!offline) post({ kind: 'offline', text: L.offline })

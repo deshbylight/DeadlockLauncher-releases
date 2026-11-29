@@ -1,11 +1,11 @@
 {
-  "version": "0.6.14",
-  "notes": "Soft hover ticks on buttons, pitched by place in the row; Settings > Audio toggle",
-  "pub_date": "2026-11-29T08:48:00.779Z",
+  "version": "0.6.15",
+  "notes": "Hover sound is now a quiet ambient tone; mod cards get it too, pitched by column",
+  "pub_date": "2026-11-29T08:58:09.910Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzlydXh3T1M2UVJmblVWL01BMEI2SExYKzRsSDB3RzkzR0NmOFhYOUZxcTlsZWcvQXhyd2VvQWdoTzVYRTBjeHRKdFRoWGJtdWRUSjVqcEo1dmVNZXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQyMDgwCWZpbGU6TG9ja1N0ZXBfMC42LjE0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTQKa3k1dDE0cHZWV3B3ZHErajArcTRBTE1kMEd6NldJTEtaM2RoRVdGclpwTXRSREsyYVJlMDNaUnZNb0VncmZsZkorMWdLNE9Ld295RnBIMUljOVhSQmc9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.14_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzF3d3kwT05mc3AyYUVIKzNNRmxjeHY0c0FoaFRKUHkwTmZ1Mlo1YTZzcHdZd3RPMy9rMHVDZDhsSWo5S05qOEJCN1NOalhncFlrOTd5SW9iYXZZb2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQyNjg5CWZpbGU6TG9ja1N0ZXBfMC42LjE1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTUKWllyOGxCQ1RITzFNZW5mdFRNSFoyazRHZjZQZ01oamRCYnhmdTBnV0ZYSk81clp0ZnFlVU1uVzNzUGVmVldJam9DNENWeVVNSVZjQXdpNjM5SVgzREE9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.15_x64-setup.exe"
     }
   }
 }

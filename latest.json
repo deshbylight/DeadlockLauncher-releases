@@ -1,11 +1,11 @@
 {
-  "version": "0.6.27",
-  "notes": "Skins: hero icon on your portraits now follows your own hero after a mod change (bots no longer mistaken for you) and waits until the new skins are loaded",
-  "pub_date": "2026-11-29T13:49:18.049Z",
+  "version": "0.6.28",
+  "notes": "Skins: a skin's hero card now shows live on your own top bar portrait",
+  "pub_date": "2026-11-29T14:04:36.521Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzZrbHNiUThuNDZaMUwvc1lpdjhlSW1KcEFzNW96T0duL3lRTkFYM3U5T1VEcDNZYm1FNnpMYVcrdkZUY1dxeXVRQzBPbm5vS05GazhvZnRHSUZQUUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYwMTU3CWZpbGU6TG9ja1N0ZXBfMC42LjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjcKZlQybUM1aWpEZFE5b2xBZlQrV2JwbVNXVmNsdXIxWklVYzMveG5NU1hCbEp2dTA5SzdFODVXbHM2TnZGTURhU0p2d2dpUmhteGZnZHQwcEFNSjAyQXc9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzF4Uk5tc2JrV3FkdEcxNHg1WHdTVnJPSTBXWE5GaE1nNWJZN2p0UDFpaVpxNlZoK0xBcTVOY1lmamhWRFVPWmN0RGtibnV3WWJ4VjJ0WStpVGpsTVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYxMDc2CWZpbGU6TG9ja1N0ZXBfMC42LjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjgKaFIxTVczQmQvWXZZOVNwUlBnR014blkrUGNXQXJab2lRYi9JbEVUZUY0dGdEREtlVXJqanJHVWJ3U2RySlFrSWoraU9VK3RRZ1ZZWHJBWTgweTFoQ2c9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.28_x64-setup.exe"
     }
   }
 }

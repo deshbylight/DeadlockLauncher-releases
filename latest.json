@@ -1,11 +1,11 @@
 {
-  "version": "0.6.18",
-  "notes": "Live HUD mods: HUD style and image mods turned on while the game runs now show in the hideout after the skins load, no restart (Modlock CLI dl84)",
-  "pub_date": "2026-11-29T11:11:40.826Z",
+  "version": "0.6.19",
+  "notes": "Live HUD mods: after a launcher update the game gets the new in-game package on its next start (it kept the old one, so HUD mods did not apply live); HUD mod arrival logged in the game console (Modlock CLI dl85)",
+  "pub_date": "2026-11-29T11:40:09.637Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzFnNVN3c3pIa3hKK3lMUnk0UVBFMXYyZ2x4R1Z2dDBCKzdyRjN0S0JVaS9ZMGZkUUVwUVZGMVdPTVNXTGJBT0dXRWdiTjcxL1FZajFqZGhsdVU5SHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUwNzAwCWZpbGU6TG9ja1N0ZXBfMC42LjE4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTgKaXpmM0N5cWlmdTBFMVZGdllpL1NrTFI5c2xvSmxzMStyU3hjWmFuc1FNN0ZiL0JiZGlmKzNDTGxia1lHbjlhdU1jd3VoTkNvVDMxRjZ2RmVTSDZNRGc9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.18_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bytiYXl4OTE4aS9aUXErbnBkU01mYThBQTRqc2phTVlrUDR3RWJKcjZPeElhSWVvRGtTVG10azE3c3NqNm1vTjBZdVozSjVqaWR6Y2pObXhmT1BwZFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUyNDA5CWZpbGU6TG9ja1N0ZXBfMC42LjE5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMTkKbmZrcC9jQThqS2pYaG1CaVlONCtHekd4Yy95WlMzbFpyYnVUZGRhMU1uV3hkUDZ5Nzc2aUFlUHlPZ0pDRS9CNDZBQjVNdkF2OHMyS1VGa1pzTkdRQVE9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.19_x64-setup.exe"
     }
   }
 }

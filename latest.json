@@ -1,11 +1,11 @@
 {
-  "version": "0.6.26",
-  "notes": "Skins: a skin's hero icon now shows live on your hero's level and party portraits in the hideout (no game restart)",
-  "pub_date": "2026-11-29T13:37:58.171Z",
+  "version": "0.6.27",
+  "notes": "Skins: hero icon on your portraits now follows your own hero after a mod change (bots no longer mistaken for you) and waits until the new skins are loaded",
+  "pub_date": "2026-11-29T13:49:18.049Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3hJaHNjcERCaGNySG9IVHI4UUUweC9TSmRCTVVudFVFNzZxbzRmZGR6c3Y0SlQwRHZEZFVidUppdElnYm03L1FpRUhRRTRjYjdFVHd4djZtTEJralFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU5NDc3CWZpbGU6TG9ja1N0ZXBfMC42LjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjYKRzErcDhTQkR3aWtKM2xaeW5QWGs4WjIzMWRDL2czejZ0TGsyb2ZsS1ptZjd2Wks5UW1LU1BwdDBvQU9QNzU4eU5JcHpRYmhCQk9NQmNjZEJIZzcwQnc9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzZrbHNiUThuNDZaMUwvc1lpdjhlSW1KcEFzNW96T0duL3lRTkFYM3U5T1VEcDNZYm1FNnpMYVcrdkZUY1dxeXVRQzBPbm5vS05GazhvZnRHSUZQUUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTYwMTU3CWZpbGU6TG9ja1N0ZXBfMC42LjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjcKZlQybUM1aWpEZFE5b2xBZlQrV2JwbVNXVmNsdXIxWklVYzMveG5NU1hCbEp2dTA5SzdFODVXbHM2TnZGTURhU0p2d2dpUmhteGZnZHQwcEFNSjAyQXc9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.27_x64-setup.exe"
     }
   }
 }

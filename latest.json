@@ -1,11 +1,11 @@
 {
-  "version": "0.6.30",
-  "notes": "LockStep hub mods open the same card and page as GameBanana mods: 3D preview, Download / Wear / Delete; author and admin controls in their own labelled blocks; likes and views",
-  "pub_date": "2026-11-29T16:27:11.593Z",
+  "version": "0.6.31",
+  "notes": "Training tab: start the AimYard aim trainer on a picked category; in-game Servers window gets an Aim Yard row (Modlock fork dl96)",
+  "pub_date": "2026-11-29T19:19:28.536Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9aSGZoNU0rc0pyNS9JSnJSM2RBaUNkakJPWUNOT0ZGdlIxZnVnbi9idXNodVY4ZUhWaXRkb3NFa0RSdUVYQzBhR0VWR3VmRTgyem1UMHZOMEViZlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY5NjMxCWZpbGU6TG9ja1N0ZXBfMC42LjMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzAKRFpBV2swbXhiUjhEWE1ESVFlQi8xSGhFVmVnUjNWcGlsb0xDRTZTelVWZFpuZEJHbkNkVTFHUGt6aGpqTzFKU1NoTXdpUkhScE1jN3owUXFEZEtPREE9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzM2V0h6QTVNZFNvVW4vcWdGQWVQelQrOUhia0JoblVXdGI0akRwSzNlRW8zVEZIYWVHNC8xNldKU1Z0UzVUU0lsbVkxRWJEN1lYYXJVNlV5SGdwdHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc5OTY4CWZpbGU6TG9ja1N0ZXBfMC42LjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzEKVVYzMkYzbzY5cjZiMTlTVlB6UEJvcFdUQXBsSEM3UnJ4aEt0U3NEdVdic25FQ2VXNjhGbEEvYTVubXkwdFlrTFFETElURkFtdVNwSCsvNnR6SG4wRGc9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.31_x64-setup.exe"
     }
   }
 }

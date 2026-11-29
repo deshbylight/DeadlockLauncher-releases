@@ -1,11 +1,11 @@
 {
-  "version": "0.6.23",
-  "notes": "In-game skins: removes the marker icon on hero portraits; quiet test build that only logs portrait details",
-  "pub_date": "2026-11-29T12:57:20.386Z",
+  "version": "0.6.24",
+  "notes": "In-game skins: quiet test build that logs the local hero for portrait refresh",
+  "pub_date": "2026-11-29T13:10:20.106Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzBTeUVwM2Q0UGFiN0kweE5FL2M5S0J3dFAzU2dxSVhSNHJqTVhkS3BGc2pxY1hWclM0Zm84VkVvcUd5ZkFmd3U5Sm55YTdNa09JekUvSFRDbUZEUXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU3MDQwCWZpbGU6TG9ja1N0ZXBfMC42LjIzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjMKU05RcnpWamRQb291VVdwd1pIekJ1YzcvelZOcTZkUGpDbGxkUDZHTEFYTThkSEQvTG1PYzlCSGN4WTlNRUphc0pmbVZiTGY1U2pDMnQ0dnQ1ZWxKQnc9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzBPK3U3QXM4dGZQeTF1ejI4aHZMc0ZnTGVQNnUwNzNScnVWNjRwRWZIMG82ZjBGdzNSOW9zNkk3amNMR1B2dW1XV2R6aDRITk16dnpzcWFiUzhvaUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU3ODE5CWZpbGU6TG9ja1N0ZXBfMC42LjI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjQKYm9Cc0YxR3dpMmE1alRCaGZIQXN2TGoxYlRZZE8xOTM3UUJYNVA3VVpKTDJxa0xsejdPNEZNdy9XaFptN2ZRQ3Fhd05NYmtpa2xyOUVUQ1M0L3BCQnc9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.24_x64-setup.exe"
     }
   }
 }

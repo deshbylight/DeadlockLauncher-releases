@@ -1,11 +1,11 @@
 {
-  "version": "0.6.20",
-  "notes": "Esc menu is back after HUD mods were turned on: live HUD mods are off, HUD mods apply after a game restart; the in-game skins window no longer lists HUD mods",
-  "pub_date": "2026-11-29T12:01:26.150Z",
+  "version": "0.6.21",
+  "notes": "In-game skins: test build for hero portrait refresh (portraits briefly show a marker icon after a skin change)",
+  "pub_date": "2026-11-29T12:37:37.022Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzBGMzcweFFFdFFPZG1ORjl5Z1cvTlVkbm9CdjlQSGVaMjBGbDNMaUtaVE5LcHo3UC8wZkRsV2hwb1l5OEVISEtqS2J5RnVRa0FuMThEajkrelc0eWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTUzNjg1CWZpbGU6TG9ja1N0ZXBfMC42LjIwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjAKNGg5ZEo5NGdWd0ZvWE1QRXRseHZEenVjeFpFbHY3eGxDYVovK2lOMEdjU2RpUiswVFVQWGJHeDBWYXFkdkFKRUxQY3VUN3YzWGxucFZCeXdJK1B6Qnc9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJkUUZDRzlZV2RUbWI1YTk2anQ0NlI2QlppQzRYeHl4dEh2U242S0pNVjZTZXA1WmR0R2ZSK09vcXBmNHVCQTF1WVp1VEt2Q2xUUUErOGw0QTd1VGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU1ODU2CWZpbGU6TG9ja1N0ZXBfMC42LjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjEKWGp6Tm53OUNQSEJQRGxhN0hBSHFDc3JqS2VTQ1M1RGRzdkFubnZ3M1A3U0pnOFd4dmMrRkFqZTZnb0c2ZG0vQ0xRRU00dmZPN3dBK1lpUXcrV2RCQnc9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.21_x64-setup.exe"
     }
   }
 }

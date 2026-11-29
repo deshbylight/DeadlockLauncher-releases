@@ -1,11 +1,11 @@
 {
-  "version": "0.6.24",
-  "notes": "In-game skins: quiet test build that logs the local hero for portrait refresh",
-  "pub_date": "2026-11-29T13:10:20.106Z",
+  "version": "0.6.25",
+  "notes": "Skins: imported skin cards open a page with their 3D preview; in-game 3D preview hides the model's default-off parts (Rem spare body and clothes)",
+  "pub_date": "2026-11-29T13:35:57.517Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzBPK3U3QXM4dGZQeTF1ejI4aHZMc0ZnTGVQNnUwNzNScnVWNjRwRWZIMG82ZjBGdzNSOW9zNkk3amNMR1B2dW1XV2R6aDRITk16dnpzcWFiUzhvaUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU3ODE5CWZpbGU6TG9ja1N0ZXBfMC42LjI0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjQKYm9Cc0YxR3dpMmE1alRCaGZIQXN2TGoxYlRZZE8xOTM3UUJYNVA3VVpKTDJxa0xsejdPNEZNdy9XaFptN2ZRQ3Fhd05NYmtpa2xyOUVUQ1M0L3BCQnc9PQo=",
-      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.24_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3pDMmx1a1pMaCtVcGgwZjcyTWJBektMWXZpbmF1eU9UcnFoSjVlVXhvMy9jZTNCOGY2N1ZaUzdSdThhOEdSanpkUmtZaGhaRWk5Q2h6cE1mMmlST3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTU5MzU3CWZpbGU6TG9ja1N0ZXBfMC42LjI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMjUKR2xCL2ZFeDkycGVBcit3UzlheDlrL2JjSjFUelUzajlId0piVE5wQUd0TWNlVHFpUmVScTBYY3FqYjJ2RmVIVno0NEszUFNqdXlyem8xNzFxMFpUQnc9PQo=",
+      "url": "https://dam-mayor-rays-donate.trycloudflare.com/dl/LockStep_0.6.25_x64-setup.exe"
     }
   }
 }

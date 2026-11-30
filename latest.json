@@ -1,11 +1,11 @@
 {
-  "version": "0.6.51",
-  "notes": "Modlock CLI dl106: the HUD guard hides parts by opacity and never touches the game's visibility, so ammo and the top bar come back after a mode",
-  "pub_date": "2026-11-30T20:10:07.597Z",
+  "version": "0.6.52",
+  "notes": "Shadow quality picked in the game menu takes the launcher's shadow settings back",
+  "pub_date": "2026-11-30T20:22:38.284Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJleVpmcWxZL1VsZ2Myd2VvWVoyQitYeGcySjEyTERjV2ZhS3Y4akFod3g4WXdyakJUSFZVeTgvZW9Gc1Job05kVE5mcWcxWjM2RXJJK2dhQUhwMkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY5NDA3CWZpbGU6TG9ja1N0ZXBfMC42LjUxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTEKVU90Tk9tQkpnbDBVcW01Nm9WU1RHU0p1N2dUTGU4Wjk0UzFUNzdIWXg3YnYraFo5YWNvNEQyYmFtZjN0U1d4TXh5VU1rcGt5ME9FdzJBZWhBMUZHQnc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.51_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3hpUU15cTAxWjlPVm5NbThMWi9LQkN6WjllZXA1TGJnZ3lDdlJDNGdzYWZ3SndSNStSRVo3Z3FJOFF3dktmY2VCdUR2MDBZbHJmRXJTUzd4M05va3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcwMTU3CWZpbGU6TG9ja1N0ZXBfMC42LjUyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTIKczFSUHFLLzZNakQvbnl2MjJvdGhhN0loMlNpaTRmNE53bSs3bkhtV1MvanZVU08rREtzSUVpK3JSYU1qNTBtTlhDWjgxMjVqVjJyazJQbVRHUURTQlE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.52_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.6.32",
-  "notes": "Training tab: one Start for the AimYard aim trainer, every drill is picked in game; Modlock CLI fork dl97 (stale mode screen dropped after leaving for a match); Play opens Steam downloads when a game update is pending",
-  "pub_date": "2026-11-30T10:24:19.176Z",
+  "version": "0.6.33",
+  "notes": "Invite requests: request access after Steam sign-in, admin request queue (oldest first, accept/decline); friend code button shown while codes are left; third-party notices in the installer",
+  "pub_date": "2026-11-30T11:49:23.753Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJIbG1ZRUM3Y25BK1BoZG1vSEV0d0k4bnRtOFNaZVJqM3NndjdSQXlFd2dqcGx5U3Z6SWE4OEtOKzk3aGVNUlBkMnlZRWhMTmQxcyt5SDJUNTU4THdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM0MjU4CWZpbGU6TG9ja1N0ZXBfMC42LjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzIKWDVkV05vNnFWS3dyUTBrRWFnSkQ0c1ZwYW12bnA5N2htNUJDVndyV3ZVRkJkTVVPbk85UHlJSHZzWmF4WEVkdUVMbTBFS3JDT294RzVsM1F3UG5URGc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.32_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bys1bmRaalZyYmJxenJLd3ZPdFZ3M2ovbFlKVmxja1J4NHpVZTdZN3k3V0VDZXpEZUd2Sm1HMk92cklwZGVjMGRLSGQ4WnYxNDNQdVZKSHZ2eE82eEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM5MzYzCWZpbGU6TG9ja1N0ZXBfMC42LjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzMKTDRoTDhUbUpBaWNVbzRpNlVrSmxiUzJYbHpnSkZFQVlTMVFxc1paZlgrbUZYa0dweVd5bzhoSnhuekE4S1V6Zk1UMmZwNlNDSGNzaE9YUzNaZUd5Q2c9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.33_x64-setup.exe"
     }
   }
 }

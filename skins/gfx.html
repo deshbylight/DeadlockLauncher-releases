@@ -7,7 +7,8 @@
      Commands: state | set~<group>~<level> | preset~<id> | copy | paste (share code via the clipboard) | restart (launcher
      restarts the game once it closes; the state's relaunch tells the renderer to quit it) | lab~<cvar>~<value> ("Все"
      tab, value "" = the game's own) | hud~<code> (HUD editor layout, "" = stock HUD).
-     Messages: state {state} (the launcher's /gfx/state as is), status {text}, offline {text} (panorama/src/gfx.ts). -->
+     Messages: state {state} (the launcher's /gfx/state as is), status {text}, offline {text}, studio {studio},
+     studiocmd {cmds} (panorama/src/gfx.ts). -->
 <html>
 <head>
 <meta charset="utf-8">
@@ -29,6 +30,10 @@ const LAB_VALUE = /^(-?\d{1,10}(\.\d{1,6})?)?$/
 const LAB_PAIR = '[a-z0-9_]{1,64}:(-?\\d{1,10}(\\.\\d{1,6})?)?'
 const LAB_LIST = new RegExp('^' + LAB_PAIR + '(,' + LAB_PAIR + ')*$')
 const HUD_CODE = /^[a-z0-9_:;,.-]{0,600}$/
+// Demo studio: a demo file name without .dem ("" = list only; studio.rs valid_demo checks it again), path edit ops.
+const DEMO = /^([A-Za-z0-9_-][A-Za-z0-9_.-]{0,79})?$/
+const STUDIO_OP = /^(new|del|rename|delpt|secs)$/
+const NUM = /^\d{1,15}$/
 
 // ---- channel to the renderer (as feed2.html) ----
 const queue = []
@@ -117,6 +122,28 @@ async function run(cmd, args) {
   }
   // The HUD editor's layout (graphics_hud.rs, panorama/src/hud_edit.ts encodeEdits); "" = the stock HUD.
   if (cmd === 'hud' && HUD_CODE.test(args[0] || '')) return send('/gfx/hud?code=' + (args[0] || ''))
+  // Demo studio (studio.rs; fork studio_window.ts): its own message kind, older forks ignore it.
+  if (cmd === 'studio' && DEMO.test(args[0] || '')) return sendStudio('/studio/state?demo=' + (args[0] || ''))
+  if (cmd === 'studioedit' && DEMO.test(args[0] || '') && STUDIO_OP.test(args[1] || '') && NUM.test(args[2] || '')
+    && NUM.test(args[3] || '') && (args[4] || '').length <= 60) {
+    return sendStudio('/studio/edit?demo=' + args[0] + '&op=' + args[1] + '&i=' + args[2] + '&j=' + args[3]
+      + '&arg=' + encodeURIComponent(args[4] || ''))
+  }
+  if (cmd === 'studiopoint' && DEMO.test(args[0] || '') && NUM.test(args[1] || '') && NUM.test(args[2] || '')) {
+    return sendStudio('/studio/point?demo=' + args[0] + '&i=' + args[1] + '&mark=' + args[2])
+  }
+}
+
+async function sendStudio(path) {
+  let studio
+  try {
+    studio = await local(path)
+  } catch (e) {
+    if (e instanceof TypeError) { online = false; return post({ kind: 'offline', text: OFFLINE }) }
+    throw e
+  }
+  online = true
+  post({ kind: 'studio', studio })
 }
 
 // The state at game start (the renderer applies the modded lines), then again whenever the launcher comes up later.
@@ -133,6 +160,29 @@ async function start() {
   }
 }
 start()
+
+// Studio remote (launcher studio_remote.rs, fork studio_remote.ts): the launcher Studio tab's buttons, polled while the
+// launcher answers and passed on as {kind: 'studiocmd', cmds: [[seq, op, ...args]]}. The first poll takes only the
+// current seq, so buttons pressed before this game started never run. A launcher without the route answers an error:
+// polled again every 5 s.
+let studioAfter = ''
+async function studioPoll() {
+  for (;;) {
+    let wait = 250
+    if (online) {
+      try {
+        const r = await local('/studio/cmd?after=' + studioAfter)
+        if (typeof r.seq === 'string' && NUM.test(r.seq)) studioAfter = r.seq
+        if (Array.isArray(r.cmds) && r.cmds.length) post({ kind: 'studiocmd', cmds: r.cmds })
+      } catch (e) {
+        if (e instanceof TypeError) online = false
+        wait = 5000
+      }
+    } else wait = 1000
+    await new Promise((done) => setTimeout(done, wait))
+  }
+}
+studioPoll()
 </script>
 </body>
 </html>

@@ -1,11 +1,11 @@
 {
-  "version": "0.6.40",
-  "notes": "Studio: Watch blocked while a take records, app remote hidden, in-game rows update in place, HUD hide keeps the mode HUD, LockStep tabs fixed; button busy bar no longer shifts buttons; CLI dl101",
-  "pub_date": "2026-11-30T15:48:35.049Z",
+  "version": "0.6.41",
+  "notes": "Studio: in-game ribbon during demo playback, camera path start/end points, target aim, player switch; empty takes greyed (CLI dl102)",
+  "pub_date": "2026-11-30T17:04:54.432Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzA0cTlsYjE3NjZmaW5UVFBTamxwcVlCcnJ3NWpqSjhXY1ZQWldiU01MUkRwVGdzbmc0cGdDMEtvaEpjREZtSTU1Q0tQRSs4bjZiWm1PMFVuVCtkYkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUzNzE0CWZpbGU6TG9ja1N0ZXBfMC42LjQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDAKZUkwdlJJWWNkcFBRdGd4TUY5WXY4NUNQYlFDNmlzeG5jZlpnMUd1bERUM1E0enAvSkx6bFhYcFd0NHFsdFc1ek84MEpLV3gwTnlodTNxV2hxbjVHREE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzE2WlphU3RlWkZoa1VBT0xYN2J1L080bnVad3NnWkRsUGsxQ0NoVXhvZVRSWVhDTk5XSnAvZGFMbzZnT1BzRVdEaFVCN0FtSjlheWVwZlI3cnRGN0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4MjkzCWZpbGU6TG9ja1N0ZXBfMC42LjQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDEKb2NmVHduSlhRWUpGTno4M3d4cy9PejhEWWtvcFN0TElzMHpmVUFIRGFINllic2VKQ0NhTzhnYzYzU1FnaGNKSWo3T2loVUc0REJBQlJiOUt5M0E5Q3c9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.41_x64-setup.exe"
     }
   }
 }

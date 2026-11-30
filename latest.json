@@ -1,11 +1,11 @@
 {
-  "version": "0.6.41",
-  "notes": "Studio: in-game ribbon during demo playback, camera path start/end points, target aim, player switch; empty takes greyed (CLI dl102)",
-  "pub_date": "2026-11-30T17:04:54.432Z",
+  "version": "0.6.42",
+  "notes": "Home banner for the week card; own server in the bottom bar; Find party only on Search/Party; rail Media block; Modes tab removed (mod controls and records on the Play mode page, auto-update in Settings)",
+  "pub_date": "2026-11-30T17:36:10.989Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzE2WlphU3RlWkZoa1VBT0xYN2J1L080bnVad3NnWkRsUGsxQ0NoVXhvZVRSWVhDTk5XSnAvZGFMbzZnT1BzRVdEaFVCN0FtSjlheWVwZlI3cnRGN0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDU4MjkzCWZpbGU6TG9ja1N0ZXBfMC42LjQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDEKb2NmVHduSlhRWUpGTno4M3d4cy9PejhEWWtvcFN0TElzMHpmVUFIRGFINllic2VKQ0NhTzhnYzYzU1FnaGNKSWo3T2loVUc0REJBQlJiOUt5M0E5Q3c9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.41_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by8xbTdmWWFQS1VKcXRqa0ZOVGc2NUtGWkthTGVHOElBUGdKZ1VTRTM0YkpteFZmMjFRd0NQSmlyZXQ1bTZPY1RQbitzRmtkM1ZBQmJSU1I5VGo0TmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwMTcwCWZpbGU6TG9ja1N0ZXBfMC42LjQyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDIKNXBLSzNGelNQYmU5VE9neDNpa3FkYmRUVWFvR0JsU1RTbUpvcDF1QXZuaGpvaDMzTDU4OWM0eUFNWHBOYTIrRGlGczQ1a3lGc2RuR3J3ZUZLSkVVRGc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.42_x64-setup.exe"
     }
   }
 }

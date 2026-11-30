@@ -1,11 +1,11 @@
 {
-  "version": "0.6.43",
-  "notes": "Anonymous usage stats (PostHog EU) with a note in About; admin: invites per player and total joined by friend codes",
-  "pub_date": "2026-11-30T17:52:52.091Z",
+  "version": "0.6.44",
+  "notes": "Play: mode page with a compact head and sub-tabs (Servers first, Own server, Records)",
+  "pub_date": "2026-11-30T18:14:14.145Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzUvVm5oTVRKTFpDdnJuTFV4T0JyNzlCbG1ZalBydlZrb1RSbXRvdjVoVDBGUFlaM3lIQlFnaGtWenplUWRkaktlQ2dsa2NnRUhMMkJMaWxoUktGM3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYxMTcxCWZpbGU6TG9ja1N0ZXBfMC42LjQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDMKa1BYTnZmZXVGY1Z2eURKcmQ2WmZXWVZhTWpYa2szSXRiVmVZazB3VzZkaFV0MmRhaUV1T1VzL2preGlEalRqNzNxVjdRM3ZtaFg0V1JVYmh4dmZhRFE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.43_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzlZRllSdHVBNmF6YUoxZDRzcVlpdHBmaXp1VzlVNkFDR1FQV21Vc2hadVhrbmhwaEVvSlRaa0hHQ09tS2YrZmZtMzBkSzdtQ291cWkxK1VVRGRsWEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYyNDUzCWZpbGU6TG9ja1N0ZXBfMC42LjQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDQKNFVBT3lSWmY4S081VW9wb0E2d2NTcjRuT2k1Nlc2V3lRV1AwL3orcjMzOFA2a3dlM2tXQ3lZM2U0VWVXMWp4Zll0RVlLWVY0TjBud2VqNXk1UXFhQkE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.44_x64-setup.exe"
     }
   }
 }

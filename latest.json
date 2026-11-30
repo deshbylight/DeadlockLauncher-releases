@@ -1,11 +1,11 @@
 {
-  "version": "0.6.47",
-  "notes": "Admin Pictures editor: Home card and mode covers with a focus point",
-  "pub_date": "2026-11-30T19:21:47.745Z",
+  "version": "0.6.48",
+  "notes": "Modlock CLI dl104: Reset interface logs which panel holds the ammo and top bar hidden",
+  "pub_date": "2026-11-30T19:34:02.892Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzc5RUlISkt4MnlMejBIdmlNMHdKTU1OQ2htWkxQWi9NeXFOS2hWdlAxTFYwTnVXdWpzWURHNXlKNjFuVGlTMEp3eVNQVWlINXhURmh0S04vd09lY0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY2NTA3CWZpbGU6TG9ja1N0ZXBfMC42LjQ3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDcKZ05QdEZSUjArMmVIbWw2QTRTSmM2ZGM1R2d5ZHgxazNxSmdVVVY4aFVQNDltT1lsbjhrWXMxVVpvNytLUXZkVEh4eVd2S1pFNWQ4OVY0RDIyWG5SQVE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.47_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzlNR05tUGdPTmd5Z2RxalI1NFFSdytLOU1uRTljRitKZGY2UlRiOUppeTVsZS81aG9PVmhMRmJ6YWNlTnBIUXdwS3N2MFV3Y1RUZmZ5a0txV05iWVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY3MjQyCWZpbGU6TG9ja1N0ZXBfMC42LjQ4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDgKTmxITU5hYW1xTzVjSDdEN3l6S2l1VGVoVXRKUGVVZXRXKzlrcHJOWUs5OWVjMk10b2RHcDF4bGpnSFBOeHR3MDlGUHVlODdnbXJUUHJuaHF0TStJQmc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.48_x64-setup.exe"
     }
   }
 }

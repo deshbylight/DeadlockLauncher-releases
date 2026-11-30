@@ -1,11 +1,11 @@
 {
-  "version": "0.6.31",
-  "notes": "Training tab: start the AimYard aim trainer on a picked category; in-game Servers window gets an Aim Yard row (Modlock fork dl96)",
-  "pub_date": "2026-11-29T19:19:28.536Z",
+  "version": "0.6.32",
+  "notes": "Training tab: one Start for the AimYard aim trainer, every drill is picked in game; Modlock CLI fork dl97 (stale mode screen dropped after leaving for a match); Play opens Steam downloads when a game update is pending",
+  "pub_date": "2026-11-30T10:24:19.176Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzM2V0h6QTVNZFNvVW4vcWdGQWVQelQrOUhia0JoblVXdGI0akRwSzNlRW8zVEZIYWVHNC8xNldKU1Z0UzVUU0lsbVkxRWJEN1lYYXJVNlV5SGdwdHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTc5OTY4CWZpbGU6TG9ja1N0ZXBfMC42LjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzEKVVYzMkYzbzY5cjZiMTlTVlB6UEJvcFdUQXBsSEM3UnJ4aEt0U3NEdVdic25FQ2VXNjhGbEEvYTVubXkwdFlrTFFETElURkFtdVNwSCsvNnR6SG4wRGc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.31_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJIbG1ZRUM3Y25BK1BoZG1vSEV0d0k4bnRtOFNaZVJqM3NndjdSQXlFd2dqcGx5U3Z6SWE4OEtOKzk3aGVNUlBkMnlZRWhMTmQxcyt5SDJUNTU4THdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM0MjU4CWZpbGU6TG9ja1N0ZXBfMC42LjMyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzIKWDVkV05vNnFWS3dyUTBrRWFnSkQ0c1ZwYW12bnA5N2htNUJDVndyV3ZVRkJkTVVPbk85UHlJSHZzWmF4WEVkdUVMbTBFS3JDT294RzVsM1F3UG5URGc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.32_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.6.38",
-  "notes": "Studio: launcher Studio tab (demo takes, camera paths, timings) and in-game LockStep Studio tab (demo playback, game HUD off, pause/speed, mode HUD strip with clock, camera points and smooth fly-through; modlock CLI fork-0.1.112-dl99)",
-  "pub_date": "2026-11-30T14:38:30.041Z",
+  "version": "0.6.39",
+  "notes": "Studio tab buttons drive the in-game Studio (watch, pause, speed, HUD, camera points and flights); LockStep windows in game get solid backgrounds, visible button hover and selection; in-game Studio follows the launcher language (modlock CLI fork-0.1.112-dl100)",
+  "pub_date": "2026-11-30T15:11:44.218Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzRlMWVYcW1FN0ZjdmJ6MnZqZ0VZR1REWHRiQUJuWDVObGE2bmZNMnMyOU1US0JHb2lVYUR5OTVBN0l6eVBTRWNFS2I2a2lOZmJvU3pCUnhMUVJPaEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ5NTA5CWZpbGU6TG9ja1N0ZXBfMC42LjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzgKbFVORDJJelQ4OUdDTDhZNklFZVJSLzBMQmNKVk1MaGtiZHpJVzZ6Y096WmMyVlgyRFR6ejhaN2V4VTN6NCtVS1ZvN0lQK1R6Z0xZbERMTllBanZaQkE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by95U0hJb3c2SnFKNjIrMklnZ2x1NWtxU3c4S2VzU2RFZVpZOGlTOWpsR3JtbTVQVVl0YkpVS2MrRDFmUjdYNXE4c1kreTB0L3VXQ0QxMVJXaUkrMkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUxNTAzCWZpbGU6TG9ja1N0ZXBfMC42LjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzkKOGc0bzNyUTRFV0N5dFJkeTRSc1lmcUxESnM3ZFlrZHhZMS8zdGczUEh3bzBXK3RzSnZaU0k1RStWcjdOc0d4eTJONFVESG85UGhTclJlbi94bVB4QUE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.39_x64-setup.exe"
     }
   }
 }

@@ -32,7 +32,9 @@ const LAB_LIST = new RegExp('^' + LAB_PAIR + '(,' + LAB_PAIR + ')*$')
 const HUD_CODE = /^[a-z0-9_:;,.-]{0,600}$/
 // Demo studio: a demo file name without .dem ("" = list only; studio.rs valid_demo checks it again), path edit ops.
 const DEMO = /^([A-Za-z0-9_-][A-Za-z0-9_.-]{0,79})?$/
-const STUDIO_OP = /^(new|del|rename|delpt|secs)$/
+const STUDIO_OP = /^(new|del|rename|untarget|delpt|secs)$/
+// A camera point's role in its path (studio.rs place_point); forks before the kinds send none: a plain point.
+const POINT_KIND = /^(add|start|end|target)$/
 const NUM = /^\d{1,15}$/
 
 // ---- channel to the renderer (as feed2.html) ----
@@ -130,7 +132,8 @@ async function run(cmd, args) {
       + '&arg=' + encodeURIComponent(args[4] || ''))
   }
   if (cmd === 'studiopoint' && DEMO.test(args[0] || '') && NUM.test(args[1] || '') && NUM.test(args[2] || '')) {
-    return sendStudio('/studio/point?demo=' + args[0] + '&i=' + args[1] + '&mark=' + args[2])
+    const kind = POINT_KIND.test(args[3] || '') ? args[3] : 'add'
+    return sendStudio('/studio/point?demo=' + args[0] + '&i=' + args[1] + '&mark=' + args[2] + '&kind=' + kind)
   }
 }
 

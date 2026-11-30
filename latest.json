@@ -1,11 +1,11 @@
 {
-  "version": "0.6.39",
-  "notes": "Studio tab buttons drive the in-game Studio (watch, pause, speed, HUD, camera points and flights); LockStep windows in game get solid backgrounds, visible button hover and selection; in-game Studio follows the launcher language (modlock CLI fork-0.1.112-dl100)",
-  "pub_date": "2026-11-30T15:11:44.218Z",
+  "version": "0.6.40",
+  "notes": "Studio: Watch blocked while a take records, app remote hidden, in-game rows update in place, HUD hide keeps the mode HUD, LockStep tabs fixed; button busy bar no longer shifts buttons; CLI dl101",
+  "pub_date": "2026-11-30T15:48:35.049Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by95U0hJb3c2SnFKNjIrMklnZ2x1NWtxU3c4S2VzU2RFZVpZOGlTOWpsR3JtbTVQVVl0YkpVS2MrRDFmUjdYNXE4c1kreTB0L3VXQ0QxMVJXaUkrMkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUxNTAzCWZpbGU6TG9ja1N0ZXBfMC42LjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzkKOGc0bzNyUTRFV0N5dFJkeTRSc1lmcUxESnM3ZFlrZHhZMS8zdGczUEh3bzBXK3RzSnZaU0k1RStWcjdOc0d4eTJONFVESG85UGhTclJlbi94bVB4QUE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.39_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzA0cTlsYjE3NjZmaW5UVFBTamxwcVlCcnJ3NWpqSjhXY1ZQWldiU01MUkRwVGdzbmc0cGdDMEtvaEpjREZtSTU1Q0tQRSs4bjZiWm1PMFVuVCtkYkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDUzNzE0CWZpbGU6TG9ja1N0ZXBfMC42LjQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDAKZUkwdlJJWWNkcFBRdGd4TUY5WXY4NUNQYlFDNmlzeG5jZlpnMUd1bERUM1E0enAvSkx6bFhYcFd0NHFsdFc1ek84MEpLV3gwTnlodTNxV2hxbjVHREE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.40_x64-setup.exe"
     }
   }
 }

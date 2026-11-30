@@ -1,11 +1,11 @@
 {
-  "version": "0.6.34",
-  "notes": "News feed: paragraphs, bullet lists, bold text and cover images",
-  "pub_date": "2026-11-30T12:39:38.870Z",
+  "version": "0.6.35",
+  "notes": "Play tab: mode cards and per-mode pages (servers, create, join by code); Search lists regular modes only; Training card; admin Requests sub-tab",
+  "pub_date": "2026-11-30T13:09:33.468Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzB5ZnlDRFo0VVMwSG53dWZQREFpWk15SVFrTHU3MkFvU3BSaVlHZ2FxdFV3eFNrbG9ZMG92MmR2eVlPSFdWWkNTbkRYL01QT3c2MDZNZ2pva0pHT2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQyMzc4CWZpbGU6TG9ja1N0ZXBfMC42LjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzQKZmg1TkpSalNZcXd5ZWdmdnRVR0JOSGFtM2w3Z2Z3S3pqSmJVUWdURDl5ODhFL0NHOXdkWWk0dlBna1pKejNJbTZtYmtBZFdGYmtDTldNS3NHMU1sQkE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJRWTBTbjdObTJlSlQxQkRtU1lxTjFDSkpzZTExNzBpczQ1SzUxWllBM094M2l1YWlteFdabFN4OWRDQTZyS3JvOU5TSjZpamRZbjV1M0ZONEg0OEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ0MTczCWZpbGU6TG9ja1N0ZXBfMC42LjM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzUKSjltS21BMUlEdXRadkdROXZxOVN4NGlUMVdQaHcwSHRuN2gxczFaUlhYV2tTelZ6Nk5ybHBxRlo0b2QrYlhVNmtnVXgvNnk0ckc0RmNmdVd5OXhRQnc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.35_x64-setup.exe"
     }
   }
 }

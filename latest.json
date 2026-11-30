@@ -1,11 +1,11 @@
 {
-  "version": "0.6.33",
-  "notes": "Invite requests: request access after Steam sign-in, admin request queue (oldest first, accept/decline); friend code button shown while codes are left; third-party notices in the installer",
-  "pub_date": "2026-11-30T11:49:23.753Z",
+  "version": "0.6.34",
+  "notes": "News feed: paragraphs, bullet lists, bold text and cover images",
+  "pub_date": "2026-11-30T12:39:38.870Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bys1bmRaalZyYmJxenJLd3ZPdFZ3M2ovbFlKVmxja1J4NHpVZTdZN3k3V0VDZXpEZUd2Sm1HMk92cklwZGVjMGRLSGQ4WnYxNDNQdVZKSHZ2eE82eEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDM5MzYzCWZpbGU6TG9ja1N0ZXBfMC42LjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzMKTDRoTDhUbUpBaWNVbzRpNlVrSmxiUzJYbHpnSkZFQVlTMVFxc1paZlgrbUZYa0dweVd5bzhoSnhuekE4S1V6Zk1UMmZwNlNDSGNzaE9YUzNaZUd5Q2c9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzB5ZnlDRFo0VVMwSG53dWZQREFpWk15SVFrTHU3MkFvU3BSaVlHZ2FxdFV3eFNrbG9ZMG92MmR2eVlPSFdWWkNTbkRYL01QT3c2MDZNZ2pva0pHT2dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQyMzc4CWZpbGU6TG9ja1N0ZXBfMC42LjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzQKZmg1TkpSalNZcXd5ZWdmdnRVR0JOSGFtM2w3Z2Z3S3pqSmJVUWdURDl5ODhFL0NHOXdkWWk0dlBna1pKejNJbTZtYmtBZFdGYmtDTldNS3NHMU1sQkE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.34_x64-setup.exe"
     }
   }
 }

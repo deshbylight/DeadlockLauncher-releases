@@ -1,11 +1,11 @@
 {
-  "version": "0.6.46",
-  "notes": "Ammo counter and top bar come back after leaving a mode; Reset interface clears hidden HUD parts",
-  "pub_date": "2026-11-30T19:15:38.761Z",
+  "version": "0.6.47",
+  "notes": "Admin Pictures editor: Home card and mode covers with a focus point",
+  "pub_date": "2026-11-30T19:21:47.745Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJJOU02bFZGRzdPOE16aEhFUXkyUXBZM0NpYkxtNmVYa0c4QkJ1TnV2NTE1SGcrMEVTV0NuQXR4eGtjalJuODhKRGpGRGdEckJVVlJiY1lxSG1CZHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY2MTM4CWZpbGU6TG9ja1N0ZXBfMC42LjQ2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDYKQ2VEaGpmdXpDK0NqZTZIZ2FCSXBrZ3lhb2FPWnRiWklMNldIWXd3YWc3NDZhZXhhNDJNcVVTRExyK0RhVXNMWE5abm1adFZEcjZRdnVZWS8xbnBuQnc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.46_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzc5RUlISkt4MnlMejBIdmlNMHdKTU1OQ2htWkxQWi9NeXFOS2hWdlAxTFYwTnVXdWpzWURHNXlKNjFuVGlTMEp3eVNQVWlINXhURmh0S04vd09lY0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDY2NTA3CWZpbGU6TG9ja1N0ZXBfMC42LjQ3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDcKZ05QdEZSUjArMmVIbWw2QTRTSmM2ZGM1R2d5ZHgxazNxSmdVVVY4aFVQNDltT1lsbjhrWXMxVVpvNytLUXZkVEh4eVd2S1pFNWQ4OVY0RDIyWG5SQVE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.47_x64-setup.exe"
     }
   }
 }

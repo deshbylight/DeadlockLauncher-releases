@@ -1,11 +1,11 @@
 {
-  "version": "0.6.35",
-  "notes": "Play tab: mode cards and per-mode pages (servers, create, join by code); Search lists regular modes only; Training card; admin Requests sub-tab",
-  "pub_date": "2026-11-30T13:09:33.468Z",
+  "version": "0.6.36",
+  "notes": "In-game LockStep graphics window: Reset interface button gives the stock HUD back after a mode (modlock CLI fork-0.1.112-dl98). Conn-test mode removed; tester tier removed.",
+  "pub_date": "2026-11-30T13:51:58.678Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJRWTBTbjdObTJlSlQxQkRtU1lxTjFDSkpzZTExNzBpczQ1SzUxWllBM094M2l1YWlteFdabFN4OWRDQTZyS3JvOU5TSjZpamRZbjV1M0ZONEg0OEFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ0MTczCWZpbGU6TG9ja1N0ZXBfMC42LjM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzUKSjltS21BMUlEdXRadkdROXZxOVN4NGlUMVdQaHcwSHRuN2gxczFaUlhYV2tTelZ6Nk5ybHBxRlo0b2QrYlhVNmtnVXgvNnk0ckc0RmNmdVd5OXhRQnc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bytlUVVGbWpYakxqOE41RUNYSUw5RlMvM2MvUjZOQTdsSlBCc2IzckwwMk96SnFkd1c4OGtWbnRkejdidXY4Q09va1QrL2dGREVzMzRNRENMMWRQUndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ2NzE4CWZpbGU6TG9ja1N0ZXBfMC42LjM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzYKODQxckNZZGx2TlF4OHpRUjY1ZlMyTFluZU02ZVRDSnAxTTF5TFpZSkhlb1Z3cWVVMGtGdDgxMkF3Y2lJdStWUXBHUGNSOFRrSnBZMC9QRUEvUVlzQ2c9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.36_x64-setup.exe"
     }
   }
 }

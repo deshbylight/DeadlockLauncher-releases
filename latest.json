@@ -1,11 +1,11 @@
 {
-  "version": "0.6.37",
-  "notes": "News tab with sections and tag colours; Home shows the skin of the week; like your own LockStep mods, live counters; Refresh button on the Mods tab",
-  "pub_date": "2026-11-30T14:35:40.899Z",
+  "version": "0.6.38",
+  "notes": "Studio: launcher Studio tab (demo takes, camera paths, timings) and in-game LockStep Studio tab (demo playback, game HUD off, pause/speed, mode HUD strip with clock, camera points and smooth fly-through; modlock CLI fork-0.1.112-dl99)",
+  "pub_date": "2026-11-30T14:38:30.041Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3dQdy9admtPWkhFRFMvTGJ1VHR0L20xUDZMazA0Q2dXa0NiNnNLeGJsY0trUmdYT1JoeC9UVUV0aEQ3RmYrNnpoVkozN2tuM2pzWlBxTnMvN3hGcFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ5MzQwCWZpbGU6TG9ja1N0ZXBfMC42LjM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzcKSkdwRFFYK3poZGNGSHd2cU9YSDRnR2dtekc0K2xtTnZ0akRaVnR1N0xsU2pidEt0QjVUL1pEWFlEUEVLc0MvZGxRdU9ZN2ZLQ0JOTnhYUXdaaGFWRHc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzRlMWVYcW1FN0ZjdmJ6MnZqZ0VZR1REWHRiQUJuWDVObGE2bmZNMnMyOU1US0JHb2lVYUR5OTVBN0l6eVBTRWNFS2I2a2lOZmJvU3pCUnhMUVJPaEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDQ5NTA5CWZpbGU6TG9ja1N0ZXBfMC42LjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuMzgKbFVORDJJelQ4OUdDTDhZNklFZVJSLzBMQmNKVk1MaGtiZHpJVzZ6Y096WmMyVlgyRFR6ejhaN2V4VTN6NCtVS1ZvN0lQK1R6Z0xZbERMTllBanZaQkE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.38_x64-setup.exe"
     }
   }
 }

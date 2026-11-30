@@ -164,6 +164,24 @@ async function start() {
 }
 start()
 
+// Shadow quality picked in the game's own menu (launcher graphics_shadow.rs): /gfx/rev takes the launcher's shadow
+// cvars back and moves its number; a moved number asks for the state, whose lab the renderer presses. A launcher
+// without the route answers an error: polled again every 5 s. The count starts at 0 with the launcher; a page that
+// first reads a higher one asks for the state once more (harmless).
+async function revPoll() {
+  let rev = 0
+  for (;;) {
+    await new Promise((done) => setTimeout(done, 5000))
+    if (!online) continue
+    try {
+      const r = await local('/gfx/rev')
+      if (r.rev !== rev) await send('/gfx/state')
+      rev = r.rev
+    } catch (e) {}
+  }
+}
+revPoll()
+
 // Studio remote (launcher studio_remote.rs, fork studio_remote.ts): the launcher Studio tab's buttons, polled while the
 // launcher answers and passed on as {kind: 'studiocmd', cmds: [[seq, op, ...args]]}. The first poll takes only the
 // current seq, so buttons pressed before this game started never run. A launcher without the route answers an error:

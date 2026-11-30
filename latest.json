@@ -1,11 +1,11 @@
 {
-  "version": "0.6.44",
-  "notes": "Play: mode page with a compact head and sub-tabs (Servers first, Own server, Records)",
-  "pub_date": "2026-11-30T18:14:14.145Z",
+  "version": "0.6.45",
+  "notes": "Admin: no Search only code type, mods tier named Player, number inputs styled; Home card focus point keeps the banner hero in frame",
+  "pub_date": "2026-11-30T18:28:24.605Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzlZRllSdHVBNmF6YUoxZDRzcVlpdHBmaXp1VzlVNkFDR1FQV21Vc2hadVhrbmhwaEVvSlRaa0hHQ09tS2YrZmZtMzBkSzdtQ291cWkxK1VVRGRsWEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYyNDUzCWZpbGU6TG9ja1N0ZXBfMC42LjQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDQKNFVBT3lSWmY4S081VW9wb0E2d2NTcjRuT2k1Nlc2V3lRV1AwL3orcjMzOFA2a3dlM2tXQ3lZM2U0VWVXMWp4Zll0RVlLWVY0TjBud2VqNXk1UXFhQkE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.44_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzZFRXAyVm1hWVRURkgxM0V4RG1NbGtCSzgzVlZHM0YrT2ZWRXNBa3p2ZmlDbEVwTjk0MktuU2UybkllT3FFQWJHRmRLNTFmZ0hyc2YwM3FXQkkxZFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYzMzA0CWZpbGU6TG9ja1N0ZXBfMC42LjQ1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDUKVTE2ZDRJRHc4RHREdzYzclc1dis1aXdOL2JXYS9NODFHLzA5U0dVRUoxUmhZbDRaQTA1WXB3dnZjaFZ6U3FSb2RjOWtKM3hyZzRidG5pVnBoaVZCQWc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.45_x64-setup.exe"
     }
   }
 }

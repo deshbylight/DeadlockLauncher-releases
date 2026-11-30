@@ -1,11 +1,11 @@
 {
-  "version": "0.6.42",
-  "notes": "Home banner for the week card; own server in the bottom bar; Find party only on Search/Party; rail Media block; Modes tab removed (mod controls and records on the Play mode page, auto-update in Settings)",
-  "pub_date": "2026-11-30T17:36:10.989Z",
+  "version": "0.6.43",
+  "notes": "Anonymous usage stats (PostHog EU) with a note in About; admin: invites per player and total joined by friend codes",
+  "pub_date": "2026-11-30T17:52:52.091Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by8xbTdmWWFQS1VKcXRqa0ZOVGc2NUtGWkthTGVHOElBUGdKZ1VTRTM0YkpteFZmMjFRd0NQSmlyZXQ1bTZPY1RQbitzRmtkM1ZBQmJSU1I5VGo0TmdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYwMTcwCWZpbGU6TG9ja1N0ZXBfMC42LjQyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDIKNXBLSzNGelNQYmU5VE9neDNpa3FkYmRUVWFvR0JsU1RTbUpvcDF1QXZuaGpvaDMzTDU4OWM0eUFNWHBOYTIrRGlGczQ1a3lGc2RuR3J3ZUZLSkVVRGc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.42_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzUvVm5oTVRKTFpDdnJuTFV4T0JyNzlCbG1ZalBydlZrb1RSbXRvdjVoVDBGUFlaM3lIQlFnaGtWenplUWRkaktlQ2dsa2NnRUhMMkJMaWxoUktGM3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDYxMTcxCWZpbGU6TG9ja1N0ZXBfMC42LjQzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNDMKa1BYTnZmZXVGY1Z2eURKcmQ2WmZXWVZhTWpYa2szSXRiVmVZazB3VzZkaFV0MmRhaUV1T1VzL2preGlEalRqNzNxVjdRM3ZtaFg0V1JVYmh4dmZhRFE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.43_x64-setup.exe"
     }
   }
 }

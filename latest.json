@@ -1,11 +1,11 @@
 {
-  "version": "0.6.58",
-  "notes": "Mod downloads stop on a stalled connection instead of hanging; progress bar shows on the mode being downloaded",
-  "pub_date": "2026-12-01T12:41:08.676Z",
+  "version": "0.6.59",
+  "notes": "Modlock host fork-0.1.112-5: fixes stutter in custom modes (DePrac runs) after the game update",
+  "pub_date": "2026-12-01T12:43:41.761Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzBvaS9DQ0hxWFByRzI5TWpyc0I4MG9zaUVDZ2xHcnd2MzN4SXhZeFp1ak9iV0NQSW1oVWNQcGJRRSs2eUlscnRHWnRyN0dkUkhRaTRaUWFldEhvdlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI4ODY4CWZpbGU6TG9ja1N0ZXBfMC42LjU4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTgKZEZhMHhaQnBSd0dkeTdZT1ZOUEhXang0WlpaRk4yUnlObXI0QVNvM0dkaVg4T21LdklVdFR6SEVGdDNpNlhLOVZPVmZ6WVdlZTlXVE1KaVkwMW56Q2c9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.58_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3pubkJvQjN2aHpvZmlhSGNXbENIeXhvdExCVkZueW1UdnZXa3JVeHpaZ3ZWU2sxMytsSUtJdlZGVVVEM1BtTEgwaTBXVUoyMEl5Q3ViRkNNMlZ6bWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI5MDIxCWZpbGU6TG9ja1N0ZXBfMC42LjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTkKY2RiODRmNDFUQzZ6bGFYNVN5UllidE5ic3lUWnRZdFBOTEpBbm1KRytrYW5BSjdrWXVhTzR1QlRsSGcrbC92azc0Zm9TRXBqMGRkMkRlenpwV2J6QUE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.59_x64-setup.exe"
     }
   }
 }

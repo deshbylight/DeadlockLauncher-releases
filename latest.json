@@ -1,11 +1,11 @@
 {
-  "version": "0.6.66",
-  "notes": "Party kick; Back to party only into a live group; Stop search keeps the party; Show code; Discord leader rights and desktop app link; aim training run shows in the Training tab",
-  "pub_date": "2026-12-01T15:37:42.150Z",
+  "version": "0.6.67",
+  "notes": "Fork CLI dl109: a join from the game leaves the hideout first, so a second mode start no longer crashes the game",
+  "pub_date": "2026-12-01T15:44:54.436Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzRZOUJlOS9mZ21tM08zTUdKeEprd0kzTlZoalB5QVA1YUhQZWxoRWVKWm1XQnhZWU91NDl0NGw4MTFVVHlPSHNSTXlPK2w0NllxYmtWc1A4eDRxdkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM5NDYxCWZpbGU6TG9ja1N0ZXBfMC42LjY2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNjYKVE9qUHpYR05jdGR6TDhuMEFtTkxxaWxpTy81VEJsdUQzQ0pwLzA2am1lRFNZdEZzekdSWlVHR2xJN0R2QlAwS3ZsL2w1MkZxUnJlbnUzNVFkSXpZQVE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.66_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bythYVlYcVFSUThEYXpYb1FsOFZhZHc4Ty9tRnpSaFFuTTFuQXErUUNhbTMvRGgxVFlJK3ZYVEdCWEdTVmt6V1JtNXZrWFB1ZkdWdEw3UHJscFkzdVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM5ODk0CWZpbGU6TG9ja1N0ZXBfMC42LjY3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNjcKNHVWZmVrNThzaG5ra1dpeXlFSS9SRFkrMm1QSS93NnVIaEdpYUVhRHgvb3pvYzBUeldiNkE5Z0JVVGtIRWJ4REIwVlR2VytIZ25nRWRQd1dwUGxRQ1E9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.67_x64-setup.exe"
     }
   }
 }

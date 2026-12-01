@@ -1,11 +1,11 @@
 {
-  "version": "0.6.62",
-  "notes": "Discord voice channel for a formed group: link Discord once, members-only channel",
-  "pub_date": "2026-12-01T13:44:16.758Z",
+  "version": "0.6.63",
+  "notes": "Search and Group tabs merged: party block under the search, live terms for the leader, parties without search, join by code, friend invites",
+  "pub_date": "2026-12-01T14:11:14.562Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzlJVXo0YTZjUk1IaDVtZTJZZnViekdOQ2Nmc1o1dWRqZUNKU3FuN25OQk1tajg5djJyejhyODhhb0FUeVhqMzVPVEF2ZDNZcWZ5Q3dEYy8rQm85MndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMyNjU2CWZpbGU6TG9ja1N0ZXBfMC42LjYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNjIKMUg4U0VTNHpxbDExc2J6ellKNCtkblRNcm00Uml4RzMzOWg0dm1wWXBRdC9Ma0YvZDNaL3g4N2szMFBWRkdNK29NTDhFcVBsamxHbm9sMEZCUkFzQ2c9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.62_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzZoVHBwNXRTT2MweFZKVXdqYmRuSXg0SWlmWldTTUVZQ2NzaVZvUEdCK1NuRlY5WUlVbnZlT1VpNklNSEN5dnc3VkZhd0xlQ0loOXBGUHVGbUx6M0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM0Mjc0CWZpbGU6TG9ja1N0ZXBfMC42LjYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNjMKeXNMWEJzdEZDUFRINHNKdEZiemNwbW1yZ3NHR1F0RXFOSUFQV3hOYlQyUjNhaHRlbEpWNEdxY3BGcE5sUW1VUy95SVBZRHRtTW1SUFczaGlUb2NOQVE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.63_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.6.69",
-  "notes": "Lobby party created in game sets lane preference to With Party (CLI dl110)",
-  "pub_date": "2026-12-01T16:43:47.968Z",
+  "version": "0.6.70",
+  "notes": "In-game LockStep window: every tab framed with one even gap; hideout note inside the Skins tab",
+  "pub_date": "2026-12-01T16:53:46.606Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzFhWmREeHpPTDQrUlFucHMvVnRZcm1ZU2h5dkg0Q2hlT2xpcktQWC91S3IyWEFEZ1l6cHZvTW9rRWV6RlFxSkR6bTMwSmY0U0QvNTFhVUdmVE1iUEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQzNDI3CWZpbGU6TG9ja1N0ZXBfMC42LjY5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNjkKSkhndjFFTjlyNjI3S2RuNklab1VSbDZPZ1A0OU9WR21MZmNXYnFBY1RjRXFtSkU3ZWdGWjlwTjhRKzhUbjk0WFVCN1BjMHEra1gvWk4xL3Q3eW5PQmc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.69_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzNtNnlVdFIzVzUvbHh2VGhwSTlFMXlTdDBjK1lzbS9mNmV1RnFPSURZRU1pNEMrOFhGazRVM2lIRWxFTnZTWE1mL2RFYzNmb2dSU0t2UnFkcUx2V2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0MDI2CWZpbGU6TG9ja1N0ZXBfMC42LjcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzAKVFNLUXdhdW14WHdBQWhVbWFxTVhWdStTMmR1dGxuaCtZMjc0OG9JQzFTeGZMRGozT0hydGo1a1BQTXFzODJHS2t4MnVGNE5zZmZqbkZEQnNVTlZrRFE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.70_x64-setup.exe"
     }
   }
 }

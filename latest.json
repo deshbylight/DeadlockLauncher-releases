@@ -1,11 +1,11 @@
 {
-  "version": "0.6.71",
-  "notes": "Party panel regrouped, Invite friends window, solo Play with party starts at once, Settings General split into panels, developer update channel for owner and admins",
-  "pub_date": "2026-12-01T17:18:38.100Z",
+  "version": "0.6.72",
+  "notes": "Party buttons by role (start / invite / red leave), titled Discord voice section, invite window no longer clips buttons, rail without Website link",
+  "pub_date": "2026-12-01T17:30:49.254Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3pqeGU0alRXWGliVEkwS2gvQmh6dzc3YktqYzRvMStDcmYvRkY3djAvMWE3d2hCUXJ1VnJLRUp0SjNiS3BRbkF2MWtnWUJwdDBHLzdDdnFFNU5VTWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ1NTE3CWZpbGU6TG9ja1N0ZXBfMC42LjcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzEKVTB6UFNZSTc0T3Iva011RVNZam5naUU4UkpSQkp4Z212dFYweGRUSTlRTFd1a3ZsM0FuVlZwb24wTXdHU1NXNFlqYVRGVjdLOThMTkZ6SnE1N2Y0QWc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.71_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3dNSi9nY1BnaGtIZHdIWmIzZXhNZktMd1E4Y004a28xK1JnQTZsZjVWOXFjWW5ZU3d1bURPem91YjNEOUJOUE5naHJ4M1BqbU5ZUTZ1d1p4cVBHUEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2MjQ4CWZpbGU6TG9ja1N0ZXBfMC42LjcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzIKYXdObllWNnluV0k4M3R1SHcxSWlYQjFXSVFLek1SWXZaUUpqUEhlWUNia0UwRUJ6dlBuVjBkL2x5QVd5ZDdPbzQ4SG1jandVYVpuaEg5d2VJMWtwQWc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.72_x64-setup.exe"
     }
   }
 }

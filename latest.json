@@ -1,11 +1,11 @@
 {
-  "version": "0.6.72",
-  "notes": "Party buttons by role (start / invite / red leave), titled Discord voice section, invite window no longer clips buttons, rail without Website link",
-  "pub_date": "2026-12-01T17:30:49.254Z",
+  "version": "0.6.73",
+  "notes": "Home: friend codes card opens Profile -> Friends",
+  "pub_date": "2026-12-01T18:18:00.035Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3dNSi9nY1BnaGtIZHdIWmIzZXhNZktMd1E4Y004a28xK1JnQTZsZjVWOXFjWW5ZU3d1bURPem91YjNEOUJOUE5naHJ4M1BqbU5ZUTZ1d1p4cVBHUEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ2MjQ4CWZpbGU6TG9ja1N0ZXBfMC42LjcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzIKYXdObllWNnluV0k4M3R1SHcxSWlYQjFXSVFLek1SWXZaUUpqUEhlWUNia0UwRUJ6dlBuVjBkL2x5QVd5ZDdPbzQ4SG1jandVYVpuaEg5d2VJMWtwQWc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.72_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzNFb3lPSDJDWWFRcWxmdjBvOHJ5dVFFbWp6clU0aFF2SEIwR3RQM0hsZ1JNMUVBM21BZkk1SG1nWGJhR3AxZyt4YVpDRDFGOXNMd2FLQko3M1padEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ5MDc5CWZpbGU6TG9ja1N0ZXBfMC42LjczX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzMKQVBNanJuNVZaL0R3S2d6Q29UajBWRG9PYWdwUzFrbGF6dVE4TnFtZDZ4b3IyeGZLRTZ3SWFINjlPQVpZQUszblppSVBQdlNMVmVUbXo2c09BZTdBRHc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.73_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.6.52",
-  "notes": "Shadow quality picked in the game menu takes the launcher's shadow settings back",
-  "pub_date": "2026-11-30T20:22:38.284Z",
+  "version": "0.6.53",
+  "notes": "Training records: DePrac ranked boards per drill (solo runs count), Records block on the Training card, in-game boards read hub standings",
+  "pub_date": "2026-12-01T11:15:12.225Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3hpUU15cTAxWjlPVm5NbThMWi9LQkN6WjllZXA1TGJnZ3lDdlJDNGdzYWZ3SndSNStSRVo3Z3FJOFF3dktmY2VCdUR2MDBZbHJmRXJTUzd4M05va3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDcwMTU3CWZpbGU6TG9ja1N0ZXBfMC42LjUyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTIKczFSUHFLLzZNakQvbnl2MjJvdGhhN0loMlNpaTRmNE53bSs3bkhtV1MvanZVU08rREtzSUVpK3JSYU1qNTBtTlhDWjgxMjVqVjJyazJQbVRHUURTQlE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.52_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJTWHJtSkZlNXN3WllQOWRoZENmamVRYWpKVlR3eWZGSnNULzhqVk4zcVhVWjJVWnVVZFJxck42UUZWNXhmNGsza3B3K1RVejN4MkczZHEySGp4eGdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTIzNzExCWZpbGU6TG9ja1N0ZXBfMC42LjUzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTMKMjcvU0RhU3kzUzFCanNoSWwzd3IrUHFXdXoxTFpNUG9OZjIzMGpJMmVyQkVDS3E1UVRlRWhzRnFuci9oazFJM3E4UXlNemFLSk45cGtob3ZTa3lNQXc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.53_x64-setup.exe"
     }
   }
 }

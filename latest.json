@@ -1,11 +1,11 @@
 {
-  "version": "0.6.63",
-  "notes": "Search and Group tabs merged: party block under the search, live terms for the leader, parties without search, join by code, friend invites",
-  "pub_date": "2026-12-01T14:11:14.562Z",
+  "version": "0.6.64",
+  "notes": "Party fixes: a new party no longer shows a search, the code stays hidden, narrower open parties list, Start alone, search while training on your own server",
+  "pub_date": "2026-12-01T14:23:37.653Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzZoVHBwNXRTT2MweFZKVXdqYmRuSXg0SWlmWldTTUVZQ2NzaVZvUEdCK1NuRlY5WUlVbnZlT1VpNklNSEN5dnc3VkZhd0xlQ0loOXBGUHVGbUx6M0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM0Mjc0CWZpbGU6TG9ja1N0ZXBfMC42LjYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNjMKeXNMWEJzdEZDUFRINHNKdEZiemNwbW1yZ3NHR1F0RXFOSUFQV3hOYlQyUjNhaHRlbEpWNEdxY3BGcE5sUW1VUy95SVBZRHRtTW1SUFczaGlUb2NOQVE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.63_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzhFMVdIaFZaemFyUEhjdUJmWXMvZU04UTR4SytEWlhPYjB1L3pnYkx3TG56YldJeG0wWlFLVFR2Q01BTG9VVDltcTRsaDQyNVZHK2ppVEwxTUxpUmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTM1MDE3CWZpbGU6TG9ja1N0ZXBfMC42LjY0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNjQKMXJSakVKUzcvVlJtWlBKY0tvMkFzYlVLNEVLczAwR2MzTjErVDJtYUtjWC9QMGp4U0d5bUs2VVgwM0JhQnhSei9oVHhoQ0JsNG5weExLNGNjazJyQ0E9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.64_x64-setup.exe"
     }
   }
 }

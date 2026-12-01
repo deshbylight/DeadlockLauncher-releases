@@ -1,11 +1,11 @@
 {
-  "version": "0.6.61",
-  "notes": "D-510: in-game pages and mod UI from lockstep.page with ru.lockstep.page fallback (CLI dl108); bootstrapper falls back to ru-hub",
-  "pub_date": "2026-12-01T13:29:33.821Z",
+  "version": "0.6.62",
+  "notes": "Discord voice channel for a formed group: link Discord once, members-only channel",
+  "pub_date": "2026-12-01T13:44:16.758Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzQzNWtrVm9vT2dLQWFuc3YzVkk5Z1JWVXR4U1lNbmgrNFEzb0dPTlVVRkNzTldHQ24wZkF3U1dScmtSOENpcmRFeFdVWjF6TUdaS25BbFNrVHNZcndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMxNzczCWZpbGU6TG9ja1N0ZXBfMC42LjYxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNjEKSmIvTE9HYXlZTmZVQXEyUDg2UzRlcCtYNXFWK2NKL0dGVGtQRVIxK0duNjZSV3k1djNGT2pPZTNqaGxZazRwOG11aXV2UFpmV3ZiNGFkVk5qalJWQnc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.61_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzlJVXo0YTZjUk1IaDVtZTJZZnViekdOQ2Nmc1o1dWRqZUNKU3FuN25OQk1tajg5djJyejhyODhhb0FUeVhqMzVPVEF2ZDNZcWZ5Q3dEYy8rQm85MndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTMyNjU2CWZpbGU6TG9ja1N0ZXBfMC42LjYyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNjIKMUg4U0VTNHpxbDExc2J6ellKNCtkblRNcm00Uml4RzMzOWg0dm1wWXBRdC9Ma0YvZDNaL3g4N2szMFBWRkdNK29NTDhFcVBsamxHbm9sMEZCUkFzQ2c9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.62_x64-setup.exe"
     }
   }
 }

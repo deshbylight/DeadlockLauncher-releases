@@ -1,11 +1,11 @@
 {
-  "version": "0.6.54",
-  "notes": "Training tab cover editable in admin Pictures",
-  "pub_date": "2026-12-01T11:35:06.522Z",
+  "version": "0.6.55",
+  "notes": "Custom modes no longer show the Modlock mark and version line over the game HUD (Modlock CLI fork-0.1.112-dl107).",
+  "pub_date": "2026-12-01T11:38:26.777Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzN6Zjh3RVVHOGNLbWIyY09uWjVCTnAyRFBEOCsrc2NvVG1uTzZJUUZGQjd0V0FjNkx2WGczUzNLUCt2cHZZTlhTUWtMZkFnMVdMbVloMU56S1VkQlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI0OTA2CWZpbGU6TG9ja1N0ZXBfMC42LjU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTQKRy9FWVdOcVhBS0hFL1NPVU1FQVJyN0NqQ041d3gyeTZsZng5TG12NWJWZW9aRnR2YjlrMEx5ZVh3OW41dlY3c2JoMEFocXJsYlhIWisvYmRyNVNFRFE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzlPVWR5MnhYeDMxTTVNbGlnb1VRZXNtcHNwbWJhK2prNW12elpUTlVYc0dBWWtpd3pTbWpoTjJ4b29TbjJrM0hsQWVBam85TkZablpkWHltaFZLQkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI1MTA2CWZpbGU6TG9ja1N0ZXBfMC42LjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTUKUUNjZ013L0Ewck5BcmpiSkY1dytuU1J1SjZqb2tqU1loQzdXcW9IM1NjUXUwd1JiT3lCUUF0UGRUb0poVERzMmtzaFpxbHpiWS9kQzZCc0VqcnBMQXc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.55_x64-setup.exe"
     }
   }
 }

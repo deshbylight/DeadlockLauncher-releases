@@ -1,11 +1,11 @@
 {
-  "version": "0.6.70",
-  "notes": "In-game LockStep window: every tab framed with one even gap; hideout note inside the Skins tab",
-  "pub_date": "2026-12-01T16:53:46.606Z",
+  "version": "0.6.71",
+  "notes": "Party panel regrouped, Invite friends window, solo Play with party starts at once, Settings General split into panels, developer update channel for owner and admins",
+  "pub_date": "2026-12-01T17:18:38.100Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzNtNnlVdFIzVzUvbHh2VGhwSTlFMXlTdDBjK1lzbS9mNmV1RnFPSURZRU1pNEMrOFhGazRVM2lIRWxFTnZTWE1mL2RFYzNmb2dSU0t2UnFkcUx2V2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ0MDI2CWZpbGU6TG9ja1N0ZXBfMC42LjcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzAKVFNLUXdhdW14WHdBQWhVbWFxTVhWdStTMmR1dGxuaCtZMjc0OG9JQzFTeGZMRGozT0hydGo1a1BQTXFzODJHS2t4MnVGNE5zZmZqbkZEQnNVTlZrRFE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.70_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3pqeGU0alRXWGliVEkwS2gvQmh6dzc3YktqYzRvMStDcmYvRkY3djAvMWE3d2hCUXJ1VnJLRUp0SjNiS3BRbkF2MWtnWUJwdDBHLzdDdnFFNU5VTWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ1NTE3CWZpbGU6TG9ja1N0ZXBfMC42LjcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzEKVTB6UFNZSTc0T3Iva011RVNZam5naUU4UkpSQkp4Z212dFYweGRUSTlRTFd1a3ZsM0FuVlZwb24wTXdHU1NXNFlqYVRGVjdLOThMTkZ6SnE1N2Y0QWc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.71_x64-setup.exe"
     }
   }
 }

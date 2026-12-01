@@ -1,11 +1,11 @@
 {
-  "version": "0.6.55",
-  "notes": "Custom modes no longer show the Modlock mark and version line over the game HUD (Modlock CLI fork-0.1.112-dl107).",
-  "pub_date": "2026-12-01T11:38:26.777Z",
+  "version": "0.6.56",
+  "notes": "Training records: category then drill pick",
+  "pub_date": "2026-12-01T11:50:36.564Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzlPVWR5MnhYeDMxTTVNbGlnb1VRZXNtcHNwbWJhK2prNW12elpUTlVYc0dBWWtpd3pTbWpoTjJ4b29TbjJrM0hsQWVBam85TkZablpkWHltaFZLQkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI1MTA2CWZpbGU6TG9ja1N0ZXBfMC42LjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTUKUUNjZ013L0Ewck5BcmpiSkY1dytuU1J1SjZqb2tqU1loQzdXcW9IM1NjUXUwd1JiT3lCUUF0UGRUb0poVERzMmtzaFpxbHpiWS9kQzZCc0VqcnBMQXc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.55_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3l6UElnb2UzeUUvMVVNWksweFdVYUNVWkxidU9qQ3BiRkNldW14Ry85Z21JYURnbW5ZNERJdVlqcFVRRTQ1Y0o4dHpOengvSm1TQmlsMmJlMDc2SWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI1ODM2CWZpbGU6TG9ja1N0ZXBfMC42LjU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTYKeURDQXJXelpNSlFwV0drVGFzUExUUXM5cFZuVkpPeUpQMzVMQ3NuNGNNTm85MkZZSDhVVk5HeVZQNVBZMk5XSDhNTDhud055ajJsNERZbElQVFBHRFE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.56_x64-setup.exe"
     }
   }
 }

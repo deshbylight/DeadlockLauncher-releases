@@ -1,11 +1,11 @@
 {
-  "version": "0.6.56",
-  "notes": "Training records: category then drill pick",
-  "pub_date": "2026-12-01T11:50:36.564Z",
+  "version": "0.6.57",
+  "notes": "Russia mirror: launcher falls back to ru-hub.lockstep.page when server.json or the main hub is unreachable",
+  "pub_date": "2026-12-01T12:38:39.500Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3l6UElnb2UzeUUvMVVNWksweFdVYUNVWkxidU9qQ3BiRkNldW14Ry85Z21JYURnbW5ZNERJdVlqcFVRRTQ1Y0o4dHpOengvSm1TQmlsMmJlMDc2SWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI1ODM2CWZpbGU6TG9ja1N0ZXBfMC42LjU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTYKeURDQXJXelpNSlFwV0drVGFzUExUUXM5cFZuVkpPeUpQMzVMQ3NuNGNNTm85MkZZSDhVVk5HeVZQNVBZMk5XSDhNTDhud055ajJsNERZbElQVFBHRFE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.56_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9wQU1xRk5LcW82TFAxVWRTc0hUaW1FdmlCcDZiQlNBR253alRoMFF3Qk4zWk9MYmJROWpLMEZwZDNMVHFVWEpySlhLOWVaczA0U2d4Z0tjVkxsWlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI4NzE5CWZpbGU6TG9ja1N0ZXBfMC42LjU3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNTcKNVMzb09FS3NkSVBZRWd6aFZMSUF5dWNVOXB3SEZoT0NjM3lFWUpadklmUW9lWG95T0JMbWFTamsvNFVFWGJ3MHFRTzJFM0hRNEIzUFV1cHl5V25FQUE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.57_x64-setup.exe"
     }
   }
 }

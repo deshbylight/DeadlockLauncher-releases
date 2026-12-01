@@ -1,11 +1,11 @@
 {
-  "version": "0.6.73",
-  "notes": "Home: friend codes card opens Profile -> Friends",
-  "pub_date": "2026-12-01T18:18:00.035Z",
+  "version": "0.6.74",
+  "notes": "Bug button in the left rail: opens the feedback form with the kind Bug",
+  "pub_date": "2026-12-01T19:14:55.255Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzNFb3lPSDJDWWFRcWxmdjBvOHJ5dVFFbWp6clU0aFF2SEIwR3RQM0hsZ1JNMUVBM21BZkk1SG1nWGJhR3AxZyt4YVpDRDFGOXNMd2FLQko3M1padEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQ5MDc5CWZpbGU6TG9ja1N0ZXBfMC42LjczX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzMKQVBNanJuNVZaL0R3S2d6Q29UajBWRG9PYWdwUzFrbGF6dVE4TnFtZDZ4b3IyeGZLRTZ3SWFINjlPQVpZQUszblppSVBQdlNMVmVUbXo2c09BZTdBRHc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.73_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3kyNGdoTVR6QjJOM1RVc3hRVi94UkdwNTQ2Z2h1b3J3OXEzdmU0MlA3YXRhZm5jbTdNd2lCbllrSHlSdXhxQXFpbEZuaTR0MG9RK0xRMWhCRDZsUEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUyNDk0CWZpbGU6TG9ja1N0ZXBfMC42Ljc0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzQKZ2s3dHdZc3padjBwQTBOaVcvUlB1L0hnRmpFNzZtRmZzbG9BdnhLRURjSWVldUJna3kyOWVKbExEYlVLbmhKbDlJMlJhaDBBUzh4RlkzeU9uakdXQWc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.74_x64-setup.exe"
     }
   }
 }

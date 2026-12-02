@@ -1,11 +1,11 @@
 {
-  "version": "0.6.74",
-  "notes": "Bug button in the left rail: opens the feedback form with the kind Bug",
-  "pub_date": "2026-12-01T19:14:55.255Z",
+  "version": "0.6.75",
+  "notes": "Match skins follow the current choice at game restart while a mode session runs (fixes the old skin in Valve and bot matches and the hideout addon sound crash path)",
+  "pub_date": "2026-12-02T01:04:00.056Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3kyNGdoTVR6QjJOM1RVc3hRVi94UkdwNTQ2Z2h1b3J3OXEzdmU0MlA3YXRhZm5jbTdNd2lCbllrSHlSdXhxQXFpbEZuaTR0MG9RK0xRMWhCRDZsUEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTUyNDk0CWZpbGU6TG9ja1N0ZXBfMC42Ljc0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzQKZ2s3dHdZc3padjBwQTBOaVcvUlB1L0hnRmpFNzZtRmZzbG9BdnhLRURjSWVldUJna3kyOWVKbExEYlVLbmhKbDlJMlJhaDBBUzh4RlkzeU9uakdXQWc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.74_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzM0Q0pUYXB2VVBqZGdPUnFqKzBQVEZ5K2JJSzExb3RqaTQrYlBJQS9oNjRZVEdReTVKYkNJemxPeEFGdmNIUktramtwa3BZL2oySXdLaXYzeFBWT0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTczNDM5CWZpbGU6TG9ja1N0ZXBfMC42Ljc1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzUKSU9GZW9SZk8xdEZTNGZTQUU2WTZEaForRlQ3amx0OVI2Y1FxT0hHMVl5YVNIWVlYZmVneVF6TFhmUGdNcGhUYkJWa0duUWg4NVBzcjREK0oxS0h5RGc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.75_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.6.76",
-  "notes": "Studio hidden in the app and in game; in-game LockStep menu shows only Servers and Graphics (CLI fork-0.1.112-dl112); skins text says a match reverts to the skin chosen at game start",
-  "pub_date": "2026-12-02T05:28:37.049Z",
+  "version": "0.6.77",
+  "notes": "Graphics: effects and clothing values saved and restored per Steam account",
+  "pub_date": "2026-12-02T16:28:43.634Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzYwQVhRZHZHL3EyMW93TnJ4VjV0TzBRaEMvbHFoYzR4K0F4clgyeGRCVGcxK2taVmprdXJ0WkppbVBkdGNWYWk2RVFtb1VvK0ZxT3MycmdBc0ptL3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTg5MzE2CWZpbGU6TG9ja1N0ZXBfMC42Ljc2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzYKK0dnenNkamtYS3NwaEtxT0JQMDdOWklrT2tvSDh4YmJ2M29uZ0dXL0tQRDJOYnoyNG81ckJBclZRTWNWWGY0L2dKaTMrb1RWSHFINklkT08rRjlZQlE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.76_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9hWnA1RUZLbEQvcVJ4K3F0MlVFTmZFc0NyelBUYkFHZlBzMmt3Tzloc08rcEIzY3Y0c0x1SUt4a3NXZHZrdzFVRGZTdGZGeHBNMU5vZy92aDhSbUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4OTIzCWZpbGU6TG9ja1N0ZXBfMC42Ljc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzcKVEhmb2FVWnlreTZoalU0NTRydkJKNEpSUFVQc3B4RlpyZnZ4aXZaSHUwQzlJcVJyT0s1QTBWcUltbU9IRUhoNStUS3BLazFpWGphbDV1K1BRcHdERFE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.77_x64-setup.exe"
     }
   }
 }

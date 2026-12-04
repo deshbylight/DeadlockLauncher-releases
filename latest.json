@@ -1,11 +1,11 @@
 {
-  "version": "0.6.77",
-  "notes": "Graphics: effects and clothing values saved and restored per Steam account",
-  "pub_date": "2026-12-02T16:28:43.634Z",
+  "version": "0.6.78",
+  "notes": "Modlock host fork-0.1.112-6: fixes ability training in mod modes on game 6897",
+  "pub_date": "2026-12-04T21:57:24.298Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9hWnA1RUZLbEQvcVJ4K3F0MlVFTmZFc0NyelBUYkFHZlBzMmt3Tzloc08rcEIzY3Y0c0x1SUt4a3NXZHZrdzFVRGZTdGZGeHBNMU5vZy92aDhSbUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjI4OTIzCWZpbGU6TG9ja1N0ZXBfMC42Ljc3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzcKVEhmb2FVWnlreTZoalU0NTRydkJKNEpSUFVQc3B4RlpyZnZ4aXZaSHUwQzlJcVJyT0s1QTBWcUltbU9IRUhoNStUS3BLazFpWGphbDV1K1BRcHdERFE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.77_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzAvMGEvbzJjdlZYSklBT1A0NUdUT1BhZW1DY0h4THBteDdZS1lWL0hTT2Q2bE4wNnJ4OHM1QTVYVTJLOHRiT3B0Mkk5R3R4NVdjQ0NEMm8yV2phSWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIxNDQzCWZpbGU6TG9ja1N0ZXBfMC42Ljc4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzgKSmZhQ3FKRlpHMS80K3IySUlNWGZpdmtGN2lrUkhpREo5cm1pMVdFM2hrZUhWMThaYitPSHNZSjFXQzNGN1UwcDE2RlJiYVFSNFRxdkw2T242MEFzQXc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.78_x64-setup.exe"
     }
   }
 }

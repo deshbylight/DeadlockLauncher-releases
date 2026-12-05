@@ -1,11 +1,11 @@
 {
-  "version": "0.6.79",
-  "notes": "Modlock host fork-0.1.112-7 and CLI dl113: entity-handle spawn key values for mode portals",
-  "pub_date": "2026-12-05T01:46:13.982Z",
+  "version": "0.6.80",
+  "notes": "Modlock runtime updated to upstream 0.1.134 (host fork-0.1.134-1, CLI fork-0.1.134-dl114)",
+  "pub_date": "2026-12-05T04:08:53.138Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzJaRWdRRFFMcE9PaExYMGpiK1BKVmh6MnFvQzM1cVVLYTNMdE9vUzUxOCswUmx4bXB6T0pSdUtyMXVMdTk1SXRZaUZmekRkUTdCYjQrSDg1M0NTYlFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDM1MTczCWZpbGU6TG9ja1N0ZXBfMC42Ljc5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuNzkKZ2JidnNtRFo2OS8vMEtWQjlDbEs2RkJzUjdpeUJvME4wWEFrNjE4ZWRMM1czNU4xZzlRSUtxNXRwd2dUamZvUjZSanVMU1BsdXNmaWhlc2lmVnBPQWc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.79_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzR4Y0FsUVV0RmxYUzFoajRFaWtRdjZuRHcySW1OaHl6bWd0bXEvTzVsNTBrb0plSUR2bXFqbVBjUkd5aUhVTWNhelNzUWZ6L1YyVTRMUFJneHBNalFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQzNzMyCWZpbGU6TG9ja1N0ZXBfMC42LjgwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuODAKUGdTQVBFemRwdFM2T0ZXcDJuNmpWUi8wTm1nQlZlYXJGVTFmQ29JWURxcTlBN0RCUkxmL1kvZHRYYVNUOVp3U0xTc3NpWkNwbUUwUlB4ak4xQ3c1QXc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.80_x64-setup.exe"
     }
   }
 }

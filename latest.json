@@ -1,11 +1,11 @@
 {
-  "version": "0.6.83",
-  "notes": "Host fork-0.1.134-4: ship the current signatures file (WaveSurvival floor door)",
-  "pub_date": "2026-12-05T06:48:59.623Z",
+  "version": "0.6.84",
+  "notes": "Skins in Valve matches change between matches (start map copy), Skins tab back in the in-game LockStep menu, CLI fork-0.1.134-dl115",
+  "pub_date": "2026-12-05T07:53:32.700Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzhQRk91QmJpbERac0V5b01MSjFETW9LTlkrYVRQb1JKcTIxWFZsVVQ3b2ZPa2VPUjBhQkM3bGQwdXMzS21jSFc1aGoreUtxUjFpTnM3K0NiN2x3T0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUzMzM5CWZpbGU6TG9ja1N0ZXBfMC42LjgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuODMKUXBZWWtORUVQUjRpcnh1aEdyL1pTY1VuUkl1bFRmVHlvS0xZcHg1M0tNUE1EOWxpRVJKOUpMbDFBcnJXamluVUQ0dTNRb0srRWo4Smw0WlBpemxPRGc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.83_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzFlRzJlanZ5ZEdmVGI3ZzA5UnZneGUvdTBNbk5oYzQrbjBsazRjUUFsMzkvZDcyYTV4NGN0YUxmanFRUS9tV1l6Q3Zwa3J4eURXMTZkNUM3dmdxWFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU3MjEyCWZpbGU6TG9ja1N0ZXBfMC42Ljg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuODQKKytENklsNVdzUnMyNDFsQnN0ZkFMRGlZNjhtUE55UXNNYk0vMTAzZnhhN3NhSERIMlhmY1dNbVV2WUZ4TGZJU0YydkljU3NhcDBoeitCekJ4TTJWREE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.84_x64-setup.exe"
     }
   }
 }

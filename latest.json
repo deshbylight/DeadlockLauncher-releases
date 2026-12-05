@@ -1,11 +1,11 @@
 {
-  "version": "0.6.82",
-  "notes": "Host fork-0.1.134-3: WaveSurvival floor door test (portal regions, ground release)",
-  "pub_date": "2026-12-05T06:39:37.749Z",
+  "version": "0.6.83",
+  "notes": "Host fork-0.1.134-4: ship the current signatures file (WaveSurvival floor door)",
+  "pub_date": "2026-12-05T06:48:59.623Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9aMUphdXZjRG5reGUyNU9SeUU1dUZPMUFPdWhKT3N1aHEzSHpOakM0R2U4Sm5LenowWUpzM1pTTy9iRTFlL3JWcmozamxuMkp2b3F4UUVZRDRER0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyNzc3CWZpbGU6TG9ja1N0ZXBfMC42LjgyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuODIKdGRCU09Xc0ZyU2RRYjJkc1E2MjdmbUc1bUI5UHc2by9GclBaNTNHVjNSdG1qNkc3c1NYc1lRNU56aEhZTXc1U1lHQ1duUnBuY0hJeGNla3kwMXV6Q0E9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.82_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzhQRk91QmJpbERac0V5b01MSjFETW9LTlkrYVRQb1JKcTIxWFZsVVQ3b2ZPa2VPUjBhQkM3bGQwdXMzS21jSFc1aGoreUtxUjFpTnM3K0NiN2x3T0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUzMzM5CWZpbGU6TG9ja1N0ZXBfMC42LjgzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuODMKUXBZWWtORUVQUjRpcnh1aEdyL1pTY1VuUkl1bFRmVHlvS0xZcHg1M0tNUE1EOWxpRVJKOUpMbDFBcnJXamluVUQ0dTNRb0srRWo4Smw0WlBpemxPRGc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.83_x64-setup.exe"
     }
   }
 }

@@ -1,11 +1,11 @@
 {
-  "version": "0.6.81",
-  "notes": "Modlock host fork-0.1.134-2: modlock_portal_point (floor portal door walk-in)",
-  "pub_date": "2026-12-05T05:45:22.037Z",
+  "version": "0.6.82",
+  "notes": "Host fork-0.1.134-3: WaveSurvival floor door test (portal regions, ground release)",
+  "pub_date": "2026-12-05T06:39:37.749Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3lUdTl4K2hpQ1ZJQTVqb3hRTTBpN240RTVhUFQrZnl4NCt1ZCtmU09WZ0xOQ2V4a2xWM2xrOStBZkZQQmxSZnNGL25LU3UwODU2SGd4VlJzd0Q2MWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDQ5NTIxCWZpbGU6TG9ja1N0ZXBfMC42LjgxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuODEKa3JUOHRCNXdXV01VYUh1bEtaZ2NJeDBFS1VwSWR2NlhzbGtENGs0TzdKWHJrU0g2RnlvYk1sT0VNVHZuUmV4dWpDWHhiYlUzL1RkV1dKOFJGMTRpQmc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.81_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9aMUphdXZjRG5reGUyNU9SeUU1dUZPMUFPdWhKT3N1aHEzSHpOakM0R2U4Sm5LenowWUpzM1pTTy9iRTFlL3JWcmozamxuMkp2b3F4UUVZRDRER0FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDUyNzc3CWZpbGU6TG9ja1N0ZXBfMC42LjgyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuODIKdGRCU09Xc0ZyU2RRYjJkc1E2MjdmbUc1bUI5UHc2by9GclBaNTNHVjNSdG1qNkc3c1NYc1lRNU56aEhZTXc1U1lHQ1duUnBuY0hJeGNla3kwMXV6Q0E9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.6.82_x64-setup.exe"
     }
   }
 }

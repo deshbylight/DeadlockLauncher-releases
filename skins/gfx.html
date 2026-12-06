@@ -9,7 +9,8 @@
      tab, value "" = the game's own) | hud~<code> (HUD editor layout, "" = stock HUD).
      Messages: state {state} (the launcher's /gfx/state as is), status {text}, offline {text}, studio {studio},
      studiocmd {cmds}, mstats {stats} (panorama/src/gfx.ts).
-     Match stats (T-010, launcher match_stats.rs, fork match_stats.ts): mstats~<roster>[~<party hero ids, comma>] |
+     Match stats (T-010, launcher match_stats.rs, fork match_stats.ts): mstats~<roster>[~<party hero ids, comma>
+     [~<hero-account pairs, comma>]] |
      mstatshide~<0|1>. -->
 <html>
 <head>
@@ -42,6 +43,8 @@ const NUM = /^\d{1,15}$/
 const ROSTER = /^\d{1,4}-[0146](,\d{1,4}-[0146]){0,5};(\d{1,4}-[0146](,\d{1,4}-[0146]){0,5})?$/
 // Hero ids of the player's party teammates; forks before it send none.
 const PARTY = /^\d{1,4}(,\d{1,4}){0,4}$/
+// Hero-account pairs of the players the game has shown so far; forks before it send none.
+const ACCOUNTS = /^\d{1,4}-\d{1,10}(,\d{1,4}-\d{1,10}){0,11}$/
 
 // ---- channel to the renderer (as feed2.html) ----
 const queue = []
@@ -143,7 +146,9 @@ async function run(cmd, args) {
   }
   if (cmd === 'mstats' && ROSTER.test(args[0] || '')) {
     const party = PARTY.test(args[1] || '') ? args[1] : ''
-    return sendStats('/stats/match?roster=' + encodeURIComponent(args[0]) + (party ? '&party=' + encodeURIComponent(party) : ''))
+    const accounts = ACCOUNTS.test(args[2] || '') ? args[2] : ''
+    return sendStats('/stats/match?roster=' + encodeURIComponent(args[0]) + (party ? '&party=' + encodeURIComponent(party) : '')
+      + (accounts ? '&accounts=' + encodeURIComponent(accounts) : ''))
   }
   if (cmd === 'mstatshide' && /^[01]$/.test(args[0] || '')) return sendStats('/stats/hide?on=' + args[0])
 }

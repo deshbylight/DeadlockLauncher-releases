@@ -9,7 +9,8 @@
      tab, value "" = the game's own) | hud~<code> (HUD editor layout, "" = stock HUD).
      Messages: state {state} (the launcher's /gfx/state as is), status {text}, offline {text}, studio {studio},
      studiocmd {cmds}, mstats {stats} (panorama/src/gfx.ts).
-     Match stats (T-010, launcher match_stats.rs, fork match_stats.ts): mstats~<roster> | mstatshide~<0|1>. -->
+     Match stats (T-010, launcher match_stats.rs, fork match_stats.ts): mstats~<roster>[~<party hero ids, comma>] |
+     mstatshide~<0|1>. -->
 <html>
 <head>
 <meta charset="utf-8">
@@ -39,6 +40,8 @@ const POINT_KIND = /^(add|start|end|target)$/
 const NUM = /^\d{1,15}$/
 // The fork's roster: own team (the player first) then enemies, hero-lane pairs (launcher match_stats.rs valid_roster).
 const ROSTER = /^\d{1,4}-[0146](,\d{1,4}-[0146]){0,5};(\d{1,4}-[0146](,\d{1,4}-[0146]){0,5})?$/
+// Hero ids of the player's party teammates; forks before it send none.
+const PARTY = /^\d{1,4}(,\d{1,4}){0,4}$/
 
 // ---- channel to the renderer (as feed2.html) ----
 const queue = []
@@ -138,7 +141,10 @@ async function run(cmd, args) {
     const kind = POINT_KIND.test(args[3] || '') ? args[3] : 'add'
     return sendStudio('/studio/point?demo=' + args[0] + '&i=' + args[1] + '&mark=' + args[2] + '&kind=' + kind)
   }
-  if (cmd === 'mstats' && ROSTER.test(args[0] || '')) return sendStats('/stats/match?roster=' + encodeURIComponent(args[0]))
+  if (cmd === 'mstats' && ROSTER.test(args[0] || '')) {
+    const party = PARTY.test(args[1] || '') ? args[1] : ''
+    return sendStats('/stats/match?roster=' + encodeURIComponent(args[0]) + (party ? '&party=' + encodeURIComponent(party) : ''))
+  }
   if (cmd === 'mstatshide' && /^[01]$/.test(args[0] || '')) return sendStats('/stats/hide?on=' + args[0])
 }
 

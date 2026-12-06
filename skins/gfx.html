@@ -8,7 +8,8 @@
      restarts the game once it closes; the state's relaunch tells the renderer to quit it) | lab~<cvar>~<value> ("Все"
      tab, value "" = the game's own) | hud~<code> (HUD editor layout, "" = stock HUD).
      Messages: state {state} (the launcher's /gfx/state as is), status {text}, offline {text}, studio {studio},
-     studiocmd {cmds} (panorama/src/gfx.ts). -->
+     studiocmd {cmds}, mstats {stats} (panorama/src/gfx.ts).
+     Match stats (T-010, launcher match_stats.rs, fork match_stats.ts): mstats~<roster> | mstatshide~<0|1>. -->
 <html>
 <head>
 <meta charset="utf-8">
@@ -36,6 +37,8 @@ const STUDIO_OP = /^(new|del|rename|untarget|delpt|secs)$/
 // A camera point's role in its path (studio.rs place_point); forks before the kinds send none: a plain point.
 const POINT_KIND = /^(add|start|end|target)$/
 const NUM = /^\d{1,15}$/
+// The fork's roster: own team (the player first) then enemies, hero-lane pairs (launcher match_stats.rs valid_roster).
+const ROSTER = /^\d{1,4}-[0146](,\d{1,4}-[0146]){0,5};(\d{1,4}-[0146](,\d{1,4}-[0146]){0,5})?$/
 
 // ---- channel to the renderer (as feed2.html) ----
 const queue = []
@@ -135,6 +138,21 @@ async function run(cmd, args) {
     const kind = POINT_KIND.test(args[3] || '') ? args[3] : 'add'
     return sendStudio('/studio/point?demo=' + args[0] + '&i=' + args[1] + '&mark=' + args[2] + '&kind=' + kind)
   }
+  if (cmd === 'mstats' && ROSTER.test(args[0] || '')) return sendStats('/stats/match?roster=' + encodeURIComponent(args[0]))
+  if (cmd === 'mstatshide' && /^[01]$/.test(args[0] || '')) return sendStats('/stats/hide?on=' + args[0])
+}
+
+// Match stats answers go only to the stats chip: a launcher that is down or lacks the route (older) must not touch
+// the graphics window's status line. Down = nothing posted (the fork asks again); other errors = {error}.
+async function sendStats(path) {
+  let stats
+  try {
+    stats = await local(path)
+  } catch (e) {
+    if (e instanceof TypeError) return
+    stats = { error: String(e.message || e) }
+  }
+  post({ kind: 'mstats', stats })
 }
 
 async function sendStudio(path) {

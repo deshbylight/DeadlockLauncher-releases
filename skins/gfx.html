@@ -40,7 +40,7 @@ const STUDIO_OP = /^(new|del|rename|untarget|delpt|secs)$/
 const POINT_KIND = /^(add|start|end|target)$/
 const NUM = /^\d{1,15}$/
 // The fork's roster: own team (the player first) then enemies, hero-lane pairs (launcher match_stats.rs valid_roster).
-const ROSTER = /^\d{1,4}-[0146](,\d{1,4}-[0146]){0,5};(\d{1,4}-[0146](,\d{1,4}-[0146]){0,5})?$/
+const ROSTER = /^\d{1,4}-[0146](,\d{1,4}-[0146]){0,5};(\d{1,4}-[0146](,\d{1,4}-[0146]){0,5})?(;[as])?$/
 // Hero ids of the player's party teammates; forks before it send none.
 const PARTY = /^\d{1,4}(,\d{1,4}){0,4}$/
 // Hero-account pairs of the players the game has shown so far; forks before it send none.

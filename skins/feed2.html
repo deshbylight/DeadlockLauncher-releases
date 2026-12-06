@@ -50,7 +50,7 @@ const T = {
     stock: 'Стандартный', offline: 'Лаунчер не запущен', pickFile: 'Выберите файл', pickVariant: 'Выберите вариант',
     failed: 'Ошибка: ', noFiles: 'нет файлов', removeAsk: 'Удалить «%s»?', downloading: 'Скачивание', unpacking: 'Распаковка…',
     connecting: 'Подключение: дальше в лаунчере', checking: 'Проверка…', applying: 'Надеваю…', removing: 'Удаляю…', starting: 'Запуск…',
-    party: 'Вы в пати: выбор сохранён. Наденется, когда останетесь в хайдауте одни; в матчах — после перезапуска игры.',
+    party: 'Вы в пати: игра переподключится к хайдауту группы, и скины появятся через несколько секунд.',
   },
   en: {
     window: { title: 'Skins', shop: 'Catalog', library: 'Installed', close: 'Close', cancel: 'Cancel',
@@ -63,7 +63,7 @@ const T = {
     stock: 'Default', offline: 'The launcher is not running', pickFile: 'Choose a file', pickVariant: 'Choose a variant',
     failed: 'Error: ', noFiles: 'no files', removeAsk: 'Delete "%s"?', downloading: 'Downloading', unpacking: 'Unpacking…',
     connecting: 'Connecting: continued in the launcher', checking: 'Checking…', applying: 'Applying…', removing: 'Deleting…', starting: 'Starting…',
-    party: 'You are in a party: choice saved. It goes on when you are alone in the hideout; in matches after a game restart.',
+    party: 'You are in a party: the game reconnects to the party hideout and the skins show in a few seconds.',
   },
 }
 // dl27 keys (feed2_more.js); a page without it still serves older renderers.
@@ -83,7 +83,10 @@ const queue = []      // { key, seq, json } waiting; queue[0] is `current` while
 let current = null    // { id, parts, at, timer }
 let ids = 0
 let ack = ''
-let party = false
+// The fork's party flag (page URL `party`, then the fragment); sent on /current so the launcher builds the party
+// hideout copy (skins_hideout.rs). Unknown (an older fork before its first fragment): not sent.
+let party = q.get('party') === '1'
+let partyKnown = q.has('party')
 let lastRequest = 0
 
 // boot + seq name each message once: a resend after ACK_TIMEOUT goes out under a new title id, and a renderer
@@ -135,7 +138,10 @@ function readFragment() {
   const f = location.hash.slice(1)
   if (!f) return
   const [req, key, p, cmd, ...args] = f.split('~')
+  const was = partyKnown ? party : null
   party = p === '1'
+  partyKnown = true
+  if (party !== was) check()
   if (key && key !== ack) { ack = key; acked(key) }
   const n = Number(req)
   if (n > lastRequest && cmd) {
@@ -639,7 +645,7 @@ async function sendHud(addon) {
 async function check() {
   try {
     // have: a HUD-only change keeps the mounted addon, no map reload (launcher skins_base.rs, D-436).
-    const cur = await local('/current?have=' + encodeURIComponent(have))
+    const cur = await local('/current?have=' + encodeURIComponent(have) + (partyKnown ? '&party=' + (party ? 1 : 0) : ''))
     const now = cur.addon || ''
     offline = false
     // The launcher's language (launcher 0.5.25+): a page started before the launcher sent Russian, and the player

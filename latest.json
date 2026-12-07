@@ -1,11 +1,11 @@
 {
-  "version": "0.6.84",
-  "notes": "Skins in Valve matches change between matches (start map copy), Skins tab back in the in-game LockStep menu, CLI fork-0.1.134-dl115",
-  "pub_date": "2026-12-05T07:53:32.700Z",
+  "version": "0.7.5",
+  "notes": "Match found sound plays after leaving a mode for an official match; a late mode screen is dropped when the game reports the leave twice. Modlock CLI fork-0.1.134-dl132",
+  "pub_date": "2026-12-07T05:42:20.800Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzFlRzJlanZ5ZEdmVGI3ZzA5UnZneGUvdTBNbk5oYzQrbjBsazRjUUFsMzkvZDcyYTV4NGN0YUxmanFRUS9tV1l6Q3Zwa3J4eURXMTZkNUM3dmdxWFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDU3MjEyCWZpbGU6TG9ja1N0ZXBfMC42Ljg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjYuODQKKytENklsNVdzUnMyNDFsQnN0ZkFMRGlZNjhtUE55UXNNYk0vMTAzZnhhN3NhSERIMlhmY1dNbVV2WUZ4TGZJU0YydkljU3NhcDBoeitCekJ4TTJWREE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.6.84_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3dsNWdXS1NiZjhEbnZoU0lnZGVOVmhVeGV1a2Z2dnpXMk1xNGNQdWJwcWZuQTBxbHhCNVoxQlJ3TFkvcllVUm1sS05ybGNlL2h2UTRkdWRrdjNwalFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIyMTQwCWZpbGU6TG9ja1N0ZXBfMC43LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41Ck9PRUxPTG4ybkk0MnZURGRiK0FGWldpUEdHSFhGcFRtUDR5c3B5SVl1NG1TdTE4bGhkS2RnL0Y3bWlzVCtqSHJwVUZnbHN0S3piOUlhNi9FUWtsVEFnPT0K",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.5_x64-setup.exe"
     }
   }
 }

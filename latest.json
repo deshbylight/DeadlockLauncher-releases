@@ -1,11 +1,11 @@
 {
-  "version": "0.7.5",
-  "notes": "Match found sound plays after leaving a mode for an official match; a late mode screen is dropped when the game reports the leave twice. Modlock CLI fork-0.1.134-dl132",
-  "pub_date": "2026-12-07T05:42:20.800Z",
+  "version": "0.7.8",
+  "notes": "Mode server updated for game build 6899. Modlock host fork-0.1.134-5.",
+  "pub_date": "2026-12-08T11:15:05.131Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3dsNWdXS1NiZjhEbnZoU0lnZGVOVmhVeGV1a2Z2dnpXMk1xNGNQdWJwcWZuQTBxbHhCNVoxQlJ3TFkvcllVUm1sS05ybGNlL2h2UTRkdWRrdjNwalFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjIyMTQwCWZpbGU6TG9ja1N0ZXBfMC43LjVfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy41Ck9PRUxPTG4ybkk0MnZURGRiK0FGWldpUEdHSFhGcFRtUDR5c3B5SVl1NG1TdTE4bGhkS2RnL0Y3bWlzVCtqSHJwVUZnbHN0S3piOUlhNi9FUWtsVEFnPT0K",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzk4UWd6UitUUVRKS1F3OEM2Q3NKY0dQYzFLYnZtMUZvUnRXY3FOV1JpRGNENjdzQXcxWml1UGp5WnRKbURMbHBVekdYL1JINjdTREliYmFTQTh1VkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI4NTA0CWZpbGU6TG9ja1N0ZXBfMC43LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44ClhpNXRWVmJWMzJ6cWJ5eFhxZDN0SDc5aDVkcWJiNE14Q0k5b2ZpTHplbFNKWWJKcHRkdUJZNDRFZnRaZWRiNzRVTjFlOWtuTEFrSkwyU2V6ZEMrM0JRPT0K",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.8_x64-setup.exe"
     }
   }
 }

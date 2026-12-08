@@ -1,11 +1,11 @@
 {
-  "version": "0.7.8",
-  "notes": "Mode server updated for game build 6899. Modlock host fork-0.1.134-5.",
-  "pub_date": "2026-12-08T11:15:05.131Z",
+  "version": "0.7.9",
+  "notes": "Security fixes for skin and replay files; only the group leader counts as the mode host",
+  "pub_date": "2026-12-08T16:09:18.110Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzk4UWd6UitUUVRKS1F3OEM2Q3NKY0dQYzFLYnZtMUZvUnRXY3FOV1JpRGNENjdzQXcxWml1UGp5WnRKbURMbHBVekdYL1JINjdTREliYmFTQTh1VkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzI4NTA0CWZpbGU6TG9ja1N0ZXBfMC43LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy44ClhpNXRWVmJWMzJ6cWJ5eFhxZDN0SDc5aDVkcWJiNE14Q0k5b2ZpTHplbFNKWWJKcHRkdUJZNDRFZnRaZWRiNzRVTjFlOWtuTEFrSkwyU2V6ZEMrM0JRPT0K",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.8_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzdvVW0vcFBwWERVdkZVSC9Hc3BUdUhjWmpleFNzUXJJSWxrTGU4dndhSUVzWXBRQnR1aEk5QkVqV3JEZFp2dUdrNk9POHdvdmdGMTZjSjBzbGNWNncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2MTU3CWZpbGU6TG9ja1N0ZXBfMC43LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45CkZZM2t3NFIxOUN3UFBlNDVhWWNzYXpwMVByaDEvOStKMlNqUXJyV0xCOGdyaWY0aHMwc013c0dwTzl2UDExZDVGRzZBK1pMZzRmcWs3cDRuemplMkF3PT0K",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.9_x64-setup.exe"
     }
   }
 }

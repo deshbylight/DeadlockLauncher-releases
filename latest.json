@@ -1,11 +1,11 @@
 {
-  "version": "0.7.9",
-  "notes": "Security fixes for skin and replay files; only the group leader counts as the mode host",
-  "pub_date": "2026-12-08T16:09:18.110Z",
+  "version": "0.7.21",
+  "notes": "Group Rem cloud colors in one card, hide GameBanana sync for LockStep mods and switch compatible skin recolors without reloading the map.",
+  "pub_date": "2026-12-13T20:48:13.752Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzdvVW0vcFBwWERVdkZVSC9Hc3BUdUhjWmpleFNzUXJJSWxrTGU4dndhSUVzWXBRQnR1aEk5QkVqV3JEZFp2dUdrNk9POHdvdmdGMTZjSjBzbGNWNncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzQ2MTU3CWZpbGU6TG9ja1N0ZXBfMC43LjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy45CkZZM2t3NFIxOUN3UFBlNDVhWWNzYXpwMVByaDEvOStKMlNqUXJyV0xCOGdyaWY0aHMwc013c0dwTzl2UDExZDVGRzZBK1pMZzRmcWs3cDRuemplMkF3PT0K",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.9_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzhjMmJEelBJNGZHS2RWZWhqRGJHMmFsTFhRaCszeG81Uk1iTDBpT29QbUNtcStUcVErckpjb1A5bDNiQU5CN3AxVFJXbUNVVFlyVEhWcEsxeDZJYlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk0ODkyCWZpbGU6TG9ja1N0ZXBfMC43LjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjEKeFE3cXlPb3UxWGcrWHBGMlB1VnVObzMxQW81ditIdDhYdHY2MTEreFlGVjR2bWY5aHNRdUIwZTlHOFNJeW16S3NuNDBWSWZwZVV3cnJXWElhYWFFQlE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.21_x64-setup.exe"
     }
   }
 }

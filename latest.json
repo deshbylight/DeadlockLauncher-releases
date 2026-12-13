@@ -1,11 +1,11 @@
 {
-  "version": "0.7.21",
-  "notes": "Group Rem cloud colors in one card, hide GameBanana sync for LockStep mods and switch compatible skin recolors without reloading the map.",
-  "pub_date": "2026-12-13T20:48:13.752Z",
+  "version": "0.7.25",
+  "notes": "Group Rem cloud colors in the in-game library and refresh worn textures in place without reloading the map.",
+  "pub_date": "2026-12-13T22:08:43.539Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzhjMmJEelBJNGZHS2RWZWhqRGJHMmFsTFhRaCszeG81Uk1iTDBpT29QbUNtcStUcVErckpjb1A5bDNiQU5CN3AxVFJXbUNVVFlyVEhWcEsxeDZJYlEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk0ODkyCWZpbGU6TG9ja1N0ZXBfMC43LjIxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjEKeFE3cXlPb3UxWGcrWHBGMlB1VnVObzMxQW81ditIdDhYdHY2MTEreFlGVjR2bWY5aHNRdUIwZTlHOFNJeW16S3NuNDBWSWZwZVV3cnJXWElhYWFFQlE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.21_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzl2aHAyM3BLQ2YxR01EeXVxdlhBMXlBT2dHY2MxTi82TnUxMFkyMUw5eElXS2hUVEFESUI5NFRxREpPVzhra2c2eHRkQjNRN2RNOEpVQ3hZSFJ0R3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk5NzIzCWZpbGU6TG9ja1N0ZXBfMC43LjI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUKeEk4MFR4dzVpWldyZWsxNi9tVEVRZk1EQ2VoVFVlWDNCZkJIQ3VsN3FpWGhOWmJSdmhwNW4zRGJLWmxtdXlyR0JJaWtKbldBZmplWDZObEJFSDN5RFE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.25_x64-setup.exe"
     }
   }
 }

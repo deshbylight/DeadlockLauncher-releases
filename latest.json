@@ -1,11 +1,11 @@
 {
-  "version": "0.7.25",
-  "notes": "Group Rem cloud colors in the in-game library and refresh worn textures in place without reloading the map.",
-  "pub_date": "2026-12-13T22:08:43.539Z",
+  "version": "0.7.26",
+  "notes": "Fix pixel noise in top-bar hero portraits with older skins, including Mina and Rem.",
+  "pub_date": "2026-12-15T12:09:00.407Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzl2aHAyM3BLQ2YxR01EeXVxdlhBMXlBT2dHY2MxTi82TnUxMFkyMUw5eElXS2hUVEFESUI5NFRxREpPVzhra2c2eHRkQjNRN2RNOEpVQ3hZSFJ0R3dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MTk5NzIzCWZpbGU6TG9ja1N0ZXBfMC43LjI1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjUKeEk4MFR4dzVpWldyZWsxNi9tVEVRZk1EQ2VoVFVlWDNCZkJIQ3VsN3FpWGhOWmJSdmhwNW4zRGJLWmxtdXlyR0JJaWtKbldBZmplWDZObEJFSDN5RFE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.25_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzFxNHBPOTk5R2ovekhNRG1LMHBKQ0xMeE9wdW9JV0MwQnk3azVvQTFzSHRpWm51SDhnM085QVBOZkNmclA1Y3JCNy81RGdYYTFlbkc3d1pUVXZQL0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM2NTM5CWZpbGU6TG9ja1N0ZXBfMC43LjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjYKQU5NNnV6T2ZQY0Y4bmxMY0lRVVhYYTFabHlQcVlxbS9Qbmw3d0F2WXFGKytNTmlIdnRsVzdjMDdrYStiUWVlNVNEZXZxUHFETlZEVEEzcnprSVF2Qmc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.26_x64-setup.exe"
     }
   }
 }

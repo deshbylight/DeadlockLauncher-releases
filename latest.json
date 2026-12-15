@@ -1,11 +1,11 @@
 {
-  "version": "0.7.26",
-  "notes": "Fix pixel noise in top-bar hero portraits with older skins, including Mina and Rem.",
-  "pub_date": "2026-12-15T12:09:00.407Z",
+  "version": "0.7.27",
+  "notes": "Switch directly between stable and beta builds, including earlier versions.",
+  "pub_date": "2026-12-15T12:34:33.901Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzFxNHBPOTk5R2ovekhNRG1LMHBKQ0xMeE9wdW9JV0MwQnk3azVvQTFzSHRpWm51SDhnM085QVBOZkNmclA1Y3JCNy81RGdYYTFlbkc3d1pUVXZQL0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM2NTM5CWZpbGU6TG9ja1N0ZXBfMC43LjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjYKQU5NNnV6T2ZQY0Y4bmxMY0lRVVhYYTFabHlQcVlxbS9Qbmw3d0F2WXFGKytNTmlIdnRsVzdjMDdrYStiUWVlNVNEZXZxUHFETlZEVEEzcnprSVF2Qmc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzA5NmZIRlZDM3U1L01qMVVmZXVUWVZ4Y1FhRnFXZXRCczR0TGNXcVFqRDVMQ2pLUDk5R1I3TWxRQ3A3dzlYTUMrNmx1MDRvYU0zSko3V0pxdHpzaEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM4MDczCWZpbGU6TG9ja1N0ZXBfMC43LjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjcKbE1yNlo4YWZGL1B0UmhDQzIwZnBXcU56V05xV3MrWHZLSHVlZmNpeVZJbWZZY2p0SnZKdFpSYVA3eCtOSjBCUG1PT3hKMTFydWc2cFVYeWFaNDd1REE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.27_x64-setup.exe"
     }
   }
 }

@@ -1,15 +1,15 @@
 {
-  "version": "0.7.29",
+  "version": "0.7.30",
   "guestRuntime": [
     "modlock-cli-fork-0.1.134-dl151.zip",
     "modlock-host-fork-0.1.134-6.zip"
   ],
-  "notes": "Keep Wardrobe in LockStep Beta only. Install and launch stable and beta separately.",
-  "pub_date": "2026-12-16T21:32:07.341Z",
+  "notes": "Mod publishers can submit ZIP files for review, track decisions and restore a previously approved version. Admins can read private review notes and review the selected version.",
+  "pub_date": "2026-12-16T21:48:27.056Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzVkZUgzVmZIcTZPMlNEQTV3b3RkWC9OcXhQZlg4TU54amVERjd1TlJYZXp5VVE4QnNJQldJay9GOVMycnpUbjJmNWlJNUI0QzZUSGlhRTFLcVlKamdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU2NzI2CWZpbGU6TG9ja1N0ZXBfMC43LjI5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjkKRG16UnhaOXlFN29SYitvdmJXbXArbFhPM2xubk5SaU1oQ0hrc1h0enVuemI5MlNIN2NTaHBpWnBIeEU5SzVnRVU2VURoUHRuYUg2YUhDR3dMdFJNQWc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.29_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzM1aEZ2a25FSWp3MEZ1VUZ2c29hSTFLRVhaeUNmQmxtV0FDY0lnZWw5cFZjRDZUMmlqTlg0RUE2MGNUSXZCanJyTlJ4ZVF5dzZSZFYxeVBRQjdMd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU3NzA2CWZpbGU6TG9ja1N0ZXBfMC43LjMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzAKZG8rYVlBTDBwQnBEL1VkREIrL3laRml0cnQ1MlJadnBTTnJneEZzUG5YQU1kVi8xT1o0TVV3MXIrN0dUdnB6YzlXRnNrYWZ2WHlZNXFNQUtvNlp3Qnc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.30_x64-setup.exe"
     }
   }
 }

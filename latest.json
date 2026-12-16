@@ -1,11 +1,15 @@
 {
-  "version": "0.7.27",
-  "notes": "Switch directly between stable and beta builds, including earlier versions.",
-  "pub_date": "2026-12-15T12:34:33.901Z",
+  "version": "0.7.28",
+  "guestRuntime": [
+    "modlock-cli-fork-0.1.134-dl151.zip",
+    "modlock-host-fork-0.1.134-6.zip"
+  ],
+  "notes": "Fix audio crashes when a match is found, improve crash diagnostics and add the Wardrobe, guest access, mod sharing and a crosshair editor.",
+  "pub_date": "2026-12-16T20:00:11.283Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzA5NmZIRlZDM3U1L01qMVVmZXVUWVZ4Y1FhRnFXZXRCczR0TGNXcVFqRDVMQ2pLUDk5R1I3TWxRQ3A3dzlYTUMrNmx1MDRvYU0zSko3V0pxdHpzaEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzM4MDczCWZpbGU6TG9ja1N0ZXBfMC43LjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjcKbE1yNlo4YWZGL1B0UmhDQzIwZnBXcU56V05xV3MrWHZLSHVlZmNpeVZJbWZZY2p0SnZKdFpSYVA3eCtOSjBCUG1PT3hKMTFydWc2cFVYeWFaNDd1REE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.27_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzQwelhzaTAwZWFqVVZScjg1M1lmLzdrcFNiK01XLzBMdjc4eTZIVFhyaENmNlVrazZoU043U29xeFRqUm16MitFOG9jazVZNmpIV2M3SVNhZmI5Rnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDUxMjEwCWZpbGU6TG9ja1N0ZXBfMC43LjI4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMjgKMlVuSjNOVXQrcE4vSFFqb0lMYnA1b042d2U0SU9wd0VvRS8vb3ZwaG05SCtDQVpyRkdFMjNBSEZwR1hiS2wrVWx5VWtrRmpJdlVQbUswTkx6NjFxREE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.28_x64-setup.exe"
     }
   }
 }

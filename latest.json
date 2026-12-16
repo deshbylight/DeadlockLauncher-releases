@@ -1,15 +1,15 @@
 {
-  "version": "0.7.30",
+  "version": "0.7.31",
   "guestRuntime": [
     "modlock-cli-fork-0.1.134-dl151.zip",
     "modlock-host-fork-0.1.134-6.zip"
   ],
-  "notes": "Mod publishers can submit ZIP files for review, track decisions and restore a previously approved version. Admins can read private review notes and review the selected version.",
-  "pub_date": "2026-12-16T21:48:27.056Z",
+  "notes": "Switch between installed versions in Settings. Opening an EXE starts the last selected version.",
+  "pub_date": "2026-12-16T22:08:10.959Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzM1aEZ2a25FSWp3MEZ1VUZ2c29hSTFLRVhaeUNmQmxtV0FDY0lnZWw5cFZjRDZUMmlqTlg0RUE2MGNUSXZCanJyTlJ4ZVF5dzZSZFYxeVBRQjdMd1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU3NzA2CWZpbGU6TG9ja1N0ZXBfMC43LjMwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzAKZG8rYVlBTDBwQnBEL1VkREIrL3laRml0cnQ1MlJadnBTTnJneEZzUG5YQU1kVi8xT1o0TVV3MXIrN0dUdnB6YzlXRnNrYWZ2WHlZNXFNQUtvNlp3Qnc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzFabFFuZ0w3dXZJS2JaMG1sQlo0bVB2ajd0UDdaUDNIcjd2dGFNcVpYN3dqa3FFQThhYzg1SWZ4YXFVMjhtb1lUSEduY0xFbzQzL083NjIyU3YrUFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDU4ODkwCWZpbGU6TG9ja1N0ZXBfMC43LjMxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzEKSlBwVzdkT1FuOThlVm9KcE5nY2V0enVuVG5zQXlCS2JOVnhOV1lsakZQbXJnYUNEVVdPK2F0MmRSTmFvV2d4WE5SeFE0bjMwSkEyZFl1TXZMWkpDQ2c9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.31_x64-setup.exe"
     }
   }
 }

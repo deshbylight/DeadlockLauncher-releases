@@ -1,15 +1,15 @@
 {
-  "version": "0.7.33",
+  "version": "0.7.34",
   "guestRuntime": [
-    "modlock-cli-fork-0.1.134-dl155.zip",
+    "modlock-cli-fork-0.1.134-dl156.zip",
     "modlock-host-fork-0.1.134-6.zip"
   ],
-  "notes": "Open Wardrobe with the full accessory catalog and 300 effects for Mina. Add optional Stats with a visible switch and current patch data.",
-  "pub_date": "2026-12-25T10:23:12.100Z",
+  "notes": "Mina gets 24 new makeup styles and 100 Face Art designs. Rotate each layer, resize it by axis and mirror it across the face. In-game Stats are now optional for everyone.",
+  "pub_date": "2026-12-25T19:10:10.877Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzB1Q0ExTUFiTHJDcTQvODZpZWZVUHltbE1XYlczYW1mNVpDQ2tFTit4YTRUMXFBc1owdFRjSUxkYXQ3QUJwdXpJR0EyVGJJTWhEeWVvd1FWOUZoZ3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTk0MTkxCWZpbGU6TG9ja1N0ZXBfMC43LjMzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzMKVFJXZ0pES2laVmhiNUlaUk82UmhQMVJ1YXZIN0xvQUlwenRTMVJFck43dEFnUDUvVC9GQVJ4Z1pyMjY1YUxpdlBHWWNQdHNhTFJLWlc1K0pvaEllQVE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3l6QjlXemI5NEVDR2QvRnd0SGxZZDZxMWxFTmJGeUtQMWlTeXAxNlR3NHRoRndFcjdhWVVpMmxaUHNneXUzSVNmZVhVMEZMaFRQRnpQTWgrOEFwN3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI1ODEwCWZpbGU6TG9ja1N0ZXBfMC43LjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQKdEs1RTBuOVBzZzJOZ3U2WnJJUDR4V2ZuQ3hOQThlQnVTVXozV0Q1WCszcmJTcFQwZE5aeC9GMWxHN2lVVkx0SC9Bd2NUeEExSVQrblFIT1dhMjlCRGc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.34_x64-setup.exe"
     }
   }
 }

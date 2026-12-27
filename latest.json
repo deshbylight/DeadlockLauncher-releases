@@ -1,15 +1,15 @@
 {
-  "version": "0.7.34",
+  "version": "0.7.35",
   "guestRuntime": [
     "modlock-cli-fork-0.1.134-dl156.zip",
     "modlock-host-fork-0.1.134-6.zip"
   ],
-  "notes": "Mina gets 24 new makeup styles and 100 Face Art designs. Rotate each layer, resize it by axis and mirror it across the face. In-game Stats are now optional for everyone.",
-  "pub_date": "2026-12-25T19:10:10.877Z",
+  "notes": "Expand Wardrobe makeup and recoloring, add hero search and lane and ban forecasts to Stats, and fix 3D previews, download cancellation and dialogs.",
+  "pub_date": "2026-12-27T07:45:26.195Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3l6QjlXemI5NEVDR2QvRnd0SGxZZDZxMWxFTmJGeUtQMWlTeXAxNlR3NHRoRndFcjdhWVVpMmxaUHNneXUzSVNmZVhVMEZMaFRQRnpQTWgrOEFwN3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI1ODEwCWZpbGU6TG9ja1N0ZXBfMC43LjM0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzQKdEs1RTBuOVBzZzJOZ3U2WnJJUDR4V2ZuQ3hOQThlQnVTVXozV0Q1WCszcmJTcFQwZE5aeC9GMWxHN2lVVkx0SC9Bd2NUeEExSVQrblFIT1dhMjlCRGc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.34_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzVYZWFabGJPZ2xQSjJaaW5SYnllQlp4akVJdkptdFBSYnQ3ckpnWXZXV3BCU05RaFdoQURnY1Jqekp1T29DYVUrZXdMNTZ0VjdWTGpnTEZhSFpHQ1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU3NTI1CWZpbGU6TG9ja1N0ZXBfMC43LjM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUKdEtQZUljQkZXMlh6MlF3Ty9Ha3pLTUROd01LNWsyeDFMY2greHlhdXFKK2NzMjhhUDVTSXBjUlhld3crRThRRThwbm1RS1g0ek9NMzNpVnBYWndqRHc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.35_x64-setup.exe"
     }
   }
 }

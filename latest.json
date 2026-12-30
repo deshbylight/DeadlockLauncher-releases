@@ -1,15 +1,15 @@
 {
-  "version": "0.7.35",
+  "version": "0.7.36",
   "guestRuntime": [
-    "modlock-cli-fork-0.1.134-dl156.zip",
-    "modlock-host-fork-0.1.134-6.zip"
+    "modlock-cli-fork-0.1.160-dl160.zip",
+    "modlock-host-fork-0.1.160-1.zip"
   ],
-  "notes": "Expand Wardrobe makeup and recoloring, add hero search and lane and ban forecasts to Stats, and fix 3D previews, download cancellation and dialogs.",
-  "pub_date": "2026-12-27T07:45:26.195Z",
+  "notes": "Explore hero builds and match history, earn profile trophies and browse the redesigned mod catalog. In-game stats start off. Manage PostHog in Settings > Privacy.",
+  "pub_date": "2026-12-30T12:50:22.280Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzVYZWFabGJPZ2xQSjJaaW5SYnllQlp4akVJdkptdFBSYnQ3ckpnWXZXV3BCU05RaFdoQURnY1Jqekp1T29DYVUrZXdMNTZ0VjdWTGpnTEZhSFpHQ1FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzU3NTI1CWZpbGU6TG9ja1N0ZXBfMC43LjM1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzUKdEtQZUljQkZXMlh6MlF3Ty9Ha3pLTUROd01LNWsyeDFMY2greHlhdXFKK2NzMjhhUDVTSXBjUlhld3crRThRRThwbm1RS1g0ek9NMzNpVnBYWndqRHc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.35_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzB4ZFhmYWxlN2w0c1BrWkhXREpsNmxXV2d1Rko4bC9HaU9UaTFaQ3BXTHplNGJ1eFZVWk4wallOdlBiTDROQStFVGUweFN1eXZPakowdzJqYVVaNXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1MDIxCWZpbGU6TG9ja1N0ZXBfMC43LjM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYKbXR6SEdpajlESTFIcUJsa0ErNVl4RHVlakI4ZWRpa2krV1dvMUxpZkZUVmFZMHhsT0ZtTStwOGkwNHBoOS9iM0VWMVdpY2FINm95T3lpdkZrZXhYQVE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.36_x64-setup.exe"
     }
   }
 }

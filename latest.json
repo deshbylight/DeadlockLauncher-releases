@@ -1,15 +1,15 @@
 {
-  "version": "0.7.36",
+  "version": "0.7.37",
   "guestRuntime": [
-    "modlock-cli-fork-0.1.160-dl160.zip",
+    "modlock-cli-fork-0.1.160-dl161.zip",
     "modlock-host-fork-0.1.160-1.zip"
   ],
-  "notes": "Explore hero builds and match history, earn profile trophies and browse the redesigned mod catalog. In-game stats start off. Manage PostHog in Settings > Privacy.",
-  "pub_date": "2026-12-30T12:50:22.280Z",
+  "notes": "Match statistics are now a separate mod. Enable In-game stats in the launcher before starting Deadlock to load it. Off by default.",
+  "pub_date": "2026-12-30T13:09:44.296Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzB4ZFhmYWxlN2w0c1BrWkhXREpsNmxXV2d1Rko4bC9HaU9UaTFaQ3BXTHplNGJ1eFZVWk4wallOdlBiTDROQStFVGUweFN1eXZPakowdzJqYVVaNXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM1MDIxCWZpbGU6TG9ja1N0ZXBfMC43LjM2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzYKbXR6SEdpajlESTFIcUJsa0ErNVl4RHVlakI4ZWRpa2krV1dvMUxpZkZUVmFZMHhsT0ZtTStwOGkwNHBoOS9iM0VWMVdpY2FINm95T3lpdkZrZXhYQVE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.36_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzd5ODFNaTV2dURQNTNZbU5GNmNHdGVhbkdLeTBnK2FRVVBSc3ZESWdHK3NwbmF2THJHV0hCY2VRU1VBbDBuT1RkZUxLTEttZXorQ2EwZkZteEtWTGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM2MTgzCWZpbGU6TG9ja1N0ZXBfMC43LjM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzcKUHV1QXVFcnBFR2R4a05nSU80TVB4Y2hHK0xBZ0FMSEM1c05PRmxWa1ZKaU1wc0kzcVBMYkljL3VQVEp1RnlRMXJra3U5Sm1zWHM5d09YcmtMZDVqREE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.37_x64-setup.exe"
     }
   }
 }

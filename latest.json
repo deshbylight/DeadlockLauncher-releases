@@ -1,15 +1,15 @@
 {
-  "version": "0.7.37",
+  "version": "0.7.38",
   "guestRuntime": [
     "modlock-cli-fork-0.1.160-dl161.zip",
     "modlock-host-fork-0.1.160-1.zip"
   ],
-  "notes": "Match statistics are now a separate mod. Enable In-game stats in the launcher before starting Deadlock to load it. Off by default.",
-  "pub_date": "2026-12-30T13:09:44.296Z",
+  "notes": "Play loads enabled mods from your existing profile without importing. In-game downloads now explain failures and shared files show which mods take priority.",
+  "pub_date": "2026-12-30T17:59:36.333Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzd5ODFNaTV2dURQNTNZbU5GNmNHdGVhbkdLeTBnK2FRVVBSc3ZESWdHK3NwbmF2THJHV0hCY2VRU1VBbDBuT1RkZUxLTEttZXorQ2EwZkZteEtWTGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjM2MTgzCWZpbGU6TG9ja1N0ZXBfMC43LjM3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzcKUHV1QXVFcnBFR2R4a05nSU80TVB4Y2hHK0xBZ0FMSEM1c05PRmxWa1ZKaU1wc0kzcVBMYkljL3VQVEp1RnlRMXJra3U5Sm1zWHM5d09YcmtMZDVqREE9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.37_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3dDTWxYZkRaVlY5c3dtNkZyandRMXRkL2pQemRTakpDTVR3QW9DRmk5WHJuWWp4Y0tqek5nOSszdW1uamhZdVdNQlVOZktxU1ZEUFlXMHRHVjFQeXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUzNTc2CWZpbGU6TG9ja1N0ZXBfMC43LjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgKWm45RzRHVGV2UlJqZm4zNzI4WFBzWk9yWFZOQ28xUUFndGkxbE9SM2kyV011MTlTR2o3Z2VGekZabXdvb0ozQUJWcnIrNnVmcUMvRExFMjZmNis5Q3c9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.38_x64-setup.exe"
     }
   }
 }

@@ -1,15 +1,15 @@
 {
-  "version": "0.7.38",
+  "version": "0.7.39",
   "guestRuntime": [
-    "modlock-cli-fork-0.1.160-dl161.zip",
+    "modlock-cli-fork-0.1.160-dl162.zip",
     "modlock-host-fork-0.1.160-1.zip"
   ],
-  "notes": "Play loads enabled mods from your existing profile without importing. In-game downloads now explain failures and shared files show which mods take priority.",
-  "pub_date": "2026-12-30T17:59:36.333Z",
+  "notes": "Manage downloads in Mods, hide personal details with Streamer mode and equip large skin sets. Skins load only when launching through LockStep. Fixed window size recovery, hover volume and role assignment.",
+  "pub_date": "2026-12-31T12:14:20.753Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91b3dDTWxYZkRaVlY5c3dtNkZyandRMXRkL2pQemRTakpDTVR3QW9DRmk5WHJuWWp4Y0tqek5nOSszdW1uamhZdVdNQlVOZktxU1ZEUFlXMHRHVjFQeXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUzNTc2CWZpbGU6TG9ja1N0ZXBfMC43LjM4X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzgKWm45RzRHVGV2UlJqZm4zNzI4WFBzWk9yWFZOQ28xUUFndGkxbE9SM2kyV011MTlTR2o3Z2VGekZabXdvb0ozQUJWcnIrNnVmcUMvRExFMjZmNis5Q3c9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.38_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzI1ZzFlcHExT0kraGlRYlkwbm1UeE5ZZll2TzZYcGpKU3p6VEdvYTlWN25EWTNJV3VkaWExb3E3NURYVnA0OE4rSVJBc1FBUXUxWFNLMkxINlEya1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE5MjYwCWZpbGU6TG9ja1N0ZXBfMC43LjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkKOTgwdHhWSkxYd1VQVHhONHVLV3ZubWd0bXJUTnFFUkQ4andGREs4SVdoTVduR1E2U3VrcERpVlRMSUlmYkhacVBJYzF2S3UreDB2UUZxaU9za3VVQWc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.39_x64-setup.exe"
     }
   }
 }

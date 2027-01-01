@@ -1,15 +1,15 @@
 {
-  "version": "0.7.39",
+  "version": "0.7.40",
   "guestRuntime": [
     "modlock-cli-fork-0.1.160-dl162.zip",
     "modlock-host-fork-0.1.160-1.zip"
   ],
-  "notes": "Manage downloads in Mods, hide personal details with Streamer mode and equip large skin sets. Skins load only when launching through LockStep. Fixed window size recovery, hover volume and role assignment.",
-  "pub_date": "2026-12-31T12:14:20.753Z",
+  "notes": "Combine compatible hero mods, browse QoL and Character HUD mods, fit Wardrobe makeup more precisely, and improve Steam sign-in, updates, window sizing, previews and benchmarks.",
+  "pub_date": "2027-01-01T17:20:55.655Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzI1ZzFlcHExT0kraGlRYlkwbm1UeE5ZZll2TzZYcGpKU3p6VEdvYTlWN25EWTNJV3VkaWExb3E3NURYVnA0OE4rSVJBc1FBUXUxWFNLMkxINlEya1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE5MjYwCWZpbGU6TG9ja1N0ZXBfMC43LjM5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuMzkKOTgwdHhWSkxYd1VQVHhONHVLV3ZubWd0bXJUTnFFUkQ4andGREs4SVdoTVduR1E2U3VrcERpVlRMSUlmYkhacVBJYzF2S3UreDB2UUZxaU9za3VVQWc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.39_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzRtUU1RaXBTaVJGd2FUa0xFY254bG13VHA4YVZTblJaZXk1UkRIL2U3UXUxS3AzMUh4bUZaZ2gvTlZKZlJpT1ZiWHVYRG9PNm9uR0ZtcVp5KzAwWWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI0MDU1CWZpbGU6TG9ja1N0ZXBfMC43LjQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDAKN202dzRTMURIZmZBY1Y3OG5IdXVlZjdLNjhGYmc2djZQdGdJbUpqVHFsTi9xVDd2TWNWWUpIdllLTUJ5SVovelB5RXZaVHBNVUFVd21CMHB3ODdnQXc9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.40_x64-setup.exe"
     }
   }
 }

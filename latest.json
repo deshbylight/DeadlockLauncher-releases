@@ -1,15 +1,15 @@
 {
-  "version": "0.7.40",
+  "version": "0.7.41",
   "guestRuntime": [
     "modlock-cli-fork-0.1.160-dl162.zip",
     "modlock-host-fork-0.1.160-1.zip"
   ],
-  "notes": "Combine compatible hero mods, browse QoL and Character HUD mods, fit Wardrobe makeup more precisely, and improve Steam sign-in, updates, window sizing, previews and benchmarks.",
-  "pub_date": "2027-01-01T17:20:55.655Z",
+  "notes": "Keep compatible skins equipped when they share sounds, give the latest selection sound priority, and reuse unchanged files when reloading the hideout.",
+  "pub_date": "2027-01-02T03:10:52.119Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91bzRtUU1RaXBTaVJGd2FUa0xFY254bG13VHA4YVZTblJaZXk1UkRIL2U3UXUxS3AzMUh4bUZaZ2gvTlZKZlJpT1ZiWHVYRG9PNm9uR0ZtcVp5KzAwWWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI0MDU1CWZpbGU6TG9ja1N0ZXBfMC43LjQwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDAKN202dzRTMURIZmZBY1Y3OG5IdXVlZjdLNjhGYmc2djZQdGdJbUpqVHFsTi9xVDd2TWNWWUpIdllLTUJ5SVovelB5RXZaVHBNVUFVd21CMHB3ODdnQXc9PQo=",
-      "url": "https://hub.lockstep.page/dl/LockStep_0.7.40_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTN3RmWVMrVU91by9nT3JhUjRpUjlLbnBhaFFkNHBieW1kVU1PVDR5bk8ySjdjRXRsYUs1QWZWRW9DOTVSQlZjOTdoQnNDaEl6MzQ3N0FhK1R6NUpnbmxUeGJEbktWQUFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODU5NDUxCWZpbGU6TG9ja1N0ZXBfMC43LjQxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjcuNDEKS1QvUFVYK2hBUDMySXpHL1hjNmJ5OFNySTNZWVN5eUdTUXUxV0JVR0FYN3hYRk5kakcraEhwUlVIRGtFNllSYURPVHd1dmh1VS81NFJLa21Uckg1REE9PQo=",
+      "url": "https://hub.lockstep.page/dl/LockStep_0.7.41_x64-setup.exe"
     }
   }
 }
